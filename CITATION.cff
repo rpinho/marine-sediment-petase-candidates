@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this candidate set, please cite it as below, and cite PAZy and MGnify for the data the novelty claim is measured against."
+title: "Candidate polyester hydrolases in marine sediment metagenomes"
+abstract: >-
+  Four candidate PETase/cutinase-family hydrolases identified in MGnify's
+  marine-sediment protein catalogue (6,544,069 proteins) by criteria frozen
+  and committed before any data was downloaded: Pfam family assignment at
+  curated gathering thresholds, a predicted PETase-like fold, a complete
+  Ser-Asp-His catalytic triad at a solved enzyme's own positions, and
+  identity ceilings against UniProt, UniRef90 (release 2026_04, 125,724,408
+  clusters), PAZy and the PDB. Positive controls recovered 276 of 278 known
+  plastic-active enzymes with 0 of 1,332 decoys. No protein was expressed or
+  assayed; polyester activity is untested. Produced by AI agents under the
+  author's direction and re-derived by a blind clean-room referee. Not
+  peer-reviewed.
+type: dataset
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+keywords:
+  - PETase
+  - cutinase
+  - polyester hydrolase
+  - metagenomics
+  - marine sediment
+  - enzyme discovery
+  - protein structure prediction

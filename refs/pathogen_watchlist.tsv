@@ -1,0 +1,97 @@
+genus	category	source
+Bacillus	select_agent_genus_contains	US HHS/USDA select agents (B. anthracis); genus flagged whole
+Yersinia	select_agent_genus_contains	US HHS/USDA select agents (Y. pestis)
+Francisella	select_agent_genus_contains	US HHS/USDA select agents (F. tularensis)
+Burkholderia	select_agent_genus_contains	US HHS/USDA select agents (B. mallei, B. pseudomallei)
+Brucella	select_agent_genus_contains	US HHS/USDA select agents (Brucella spp.)
+Coxiella	select_agent_genus_contains	US HHS/USDA select agents (C. burnetii)
+Rickettsia	select_agent_genus_contains	US HHS/USDA select agents (R. prowazekii)
+Clostridium	select_agent_genus_contains	US HHS/USDA select agents (C. botulinum toxin)
+Clostridioides	human_pathogen	C. difficile
+Mycobacterium	who_priority	WHO bacterial priority pathogens (M. tuberculosis)
+Mycobacteroides	human_pathogen	M. abscessus
+Acinetobacter	who_priority	WHO priority 1 critical (A. baumannii)
+Pseudomonas	who_priority	WHO priority 1 critical (P. aeruginosa); genus flagged whole
+Klebsiella	who_priority	WHO priority 1 critical
+Escherichia	who_priority	WHO priority (pathogenic E. coli)
+Shigella	who_priority	WHO priority
+Salmonella	who_priority	WHO priority
+Enterobacter	who_priority	WHO priority 1 critical (Enterobacteriaceae)
+Serratia	who_priority	carbapenem-resistant Enterobacteriaceae
+Citrobacter	who_priority	carbapenem-resistant Enterobacteriaceae
+Proteus	who_priority	carbapenem-resistant Enterobacteriaceae
+Morganella	who_priority	carbapenem-resistant Enterobacteriaceae
+Providencia	who_priority	carbapenem-resistant Enterobacteriaceae
+Enterococcus	who_priority	WHO priority 2 high (vancomycin-resistant)
+Staphylococcus	who_priority	WHO priority 2 high (S. aureus)
+Streptococcus	who_priority	WHO priority (S. pneumoniae, S. pyogenes)
+Helicobacter	who_priority	WHO priority 2 high (H. pylori)
+Campylobacter	who_priority	WHO priority 2 high
+Neisseria	who_priority	WHO priority 2 high (N. gonorrhoeae, N. meningitidis)
+Haemophilus	who_priority	WHO priority 3 medium (H. influenzae)
+Vibrio	human_pathogen	V. cholerae, V. vulnificus, V. parahaemolyticus
+Legionella	human_pathogen	L. pneumophila
+Bordetella	human_pathogen	B. pertussis
+Corynebacterium	human_pathogen	C. diphtheriae
+Listeria	human_pathogen	L. monocytogenes
+Leptospira	human_pathogen	leptospirosis
+Borrelia	human_pathogen	Lyme disease
+Borreliella	human_pathogen	Lyme disease
+Treponema	human_pathogen	T. pallidum
+Chlamydia	human_pathogen	C. trachomatis
+Chlamydophila	human_pathogen	psittacosis
+Orientia	human_pathogen	scrub typhus
+Bartonella	human_pathogen	bartonellosis
+Nocardia	human_pathogen	nocardiosis
+Actinomyces	human_pathogen	actinomycosis
+Aeromonas	human_pathogen	opportunistic
+Stenotrophomonas	human_pathogen	S. maltophilia, opportunistic
+Elizabethkingia	human_pathogen	opportunistic, multidrug resistant
+Achromobacter	human_pathogen	opportunistic
+Moraxella	human_pathogen	M. catarrhalis
+Pasteurella	animal_pathogen	P. multocida
+Mannheimia	animal_pathogen	M. haemolytica
+Erysipelothrix	animal_pathogen	E. rhusiopathiae
+Mycoplasma	human_animal_pathogen	M. pneumoniae and livestock species
+Mycoplasmoides	human_pathogen	M. pneumoniae
+Ureaplasma	human_pathogen	urogenital
+Ralstonia	plant_pathogen	R. solanacearum (select agent, plant)
+Xanthomonas	plant_pathogen	multiple crop diseases
+Xylella	plant_pathogen	X. fastidiosa
+Erwinia	plant_pathogen	fire blight
+Dickeya	plant_pathogen	soft rot
+Pectobacterium	plant_pathogen	soft rot
+Agrobacterium	plant_pathogen	crown gall
+Candidatus_Liberibacter	plant_pathogen	citrus greening
+Liberibacter	plant_pathogen	citrus greening
+Spiroplasma	plant_insect_pathogen	corn stunt
+Clavibacter	plant_pathogen	C. michiganensis
+Streptomyces	plant_pathogen_genus_contains	S. scabies (common scab); genus flagged whole
+Rhodococcus	animal_plant_pathogen	R. equi, R. fascians
+Candida	fungal_pathogen	WHO fungal priority
+Cryptococcus	fungal_pathogen	WHO fungal priority
+Aspergillus	fungal_pathogen	WHO fungal priority
+Coccidioides	fungal_pathogen	select agent
+Histoplasma	fungal_pathogen	WHO fungal priority
+Blastomyces	fungal_pathogen	WHO fungal priority
+Paracoccidioides	fungal_pathogen	WHO fungal priority
+Talaromyces	fungal_pathogen	T. marneffei
+Fusarium	fungal_pathogen	WHO fungal priority; plant pathogen
+Nakaseomyces	fungal_pathogen	N. glabratus
+Trichophyton	fungal_pathogen	dermatophyte
+Microsporum	fungal_pathogen	dermatophyte
+Pneumocystis	fungal_pathogen	P. jirovecii
+Mucor	fungal_pathogen	mucormycosis
+Rhizopus	fungal_pathogen	mucormycosis
+Lichtheimia	fungal_pathogen	mucormycosis
+Scedosporium	fungal_pathogen	opportunistic
+Lomentospora	fungal_pathogen	opportunistic
+Magnaporthe	plant_pathogen	rice blast
+Pyricularia	plant_pathogen	rice blast
+Botrytis	plant_pathogen	grey mould
+Phytophthora	plant_pathogen	P. infestans and others
+Puccinia	plant_pathogen	cereal rusts
+Ustilago	plant_pathogen	smut
+Verticillium	plant_pathogen	wilt
+Colletotrichum	plant_pathogen	anthracnose
+Sclerotinia	plant_pathogen	white mould

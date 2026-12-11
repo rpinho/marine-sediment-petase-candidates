@@ -1,0 +1,39 @@
+tag	pazy_id	uniprot	name	organism	seq_len	substrates	reason
+A0ABY3Q520	14	A0ABY3Q520	EstB	Pseudomonas sp. B10	218	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+D7R6G8	36	D7R6G8	BsEstB	Bacillus subtilis	489	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A497NK85	41	A0A497NK85	PET46	Candidatus Bathyarchaeota archaeon	262	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+P41365	42	P41365	CalB	Moesziomyces antarcticus	342	PC,PET,PUR	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy120	120		Cbotu_EstA	Clostridium botulinum	452	PBAT,PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy132	132		101	Environmental sample	302	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy133	133		102	Environmental sample	297	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy134	134		202	Environmental sample	380	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy135	135		204	Thermofilum sp.	242	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy136	136		211	Candidatus Bathyarchaeota archaeon	264	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy137	137		214	Environmental sample	240	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy139	139		305	Environmental sample	232	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy140	140		307	Environmental sample	178	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy209	209		Lip4_120	Caldibacillus thermoamylovorans	417	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A090KQ36	210	A0A090KQ36	Est8_89	Caldibacillus thermoamylovorans	266	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy211	211		Est11_32	Caldibacillus thermoamylovorans	256	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy212	212		Est18_23	Caldibacillus thermoamylovorans	491	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A090IVG8	213	A0A090IVG8	Ces19_14	Caldibacillus thermoamylovorans	240	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy214	214		Ces39_5	Caldibacillus thermoamylovorans	249	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A413UCA3	223	A0A413UCA3	HG-2	Holdemanella biformis	259	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy224	224		HG-3	Clostridiales bacterium AM23-16LB	270	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A150JTB6	225	A0A150JTB6	HG-4	Heyndrickxia coagulans	254	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy235	235		LipMRD9	Bacillus safensis	215	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy240	240		Dkca1	Dietzia kunjamensis	462	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy244	244		PD3	Brucella anthropi	352	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy262	262		APET-23	Alphaproteobacteria bacterium	326	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy484	484		TA21	Thermoleophilum album	352	PET,PLA	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy485	485		TA26	Thermoleophilum album	321	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy486	486		TA29	Thermoleophilum album	296	PET,PLA	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A4P1LYH5	494	A0A4P1LYH5	E4	Altericroceibacterium indicum	191	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy530	530		BhEstB	Bacillus halotolerans	486	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A7D9N824	531	A0A7D9N824	LactoPETase	Lactobacillus johnsonii	249	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy532	532		LipBv	Bacillus sp. MSP13	212	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy533	533		LipSh1	Staphylococcus hominis	766	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy534	534		LipSh2	Staphylococcus hominis	755	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy535	535		LipSh3	Staphylococcus hominis	755	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+Q92KS5	536	Q92KS5	SM0281	Sinorhizobium meliloti	280	PET,PLA	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+PAZy537	537		NmCut	Neptunicella plasticusilytica	279	PET	no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein

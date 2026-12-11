@@ -1,0 +1,80 @@
+<metalink xmlns="http://www.metalinker.org/" version="3.0">
+  <publisher>
+    <name>UniProt Consortium</name>
+    <url>http://www.uniprot.org/</url>
+  </publisher>
+  <license>
+    <name>Creative Commons Attribution 4.0 International (CC BY 4.0)</name>
+    <url>http://creativecommons.org/licenses/by/4.0/</url>
+  </license>
+  <description>UniProt</description>
+  <version>2026_04</version>
+  <files>
+    <file name="README">
+      <size>6930</size>
+      <verification>
+        <hash type="md5">5adb6a3f264ff15494ce56716f843d06</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/README</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/README</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/README</url>
+      </resources>
+    </file>
+  <file name="uniref90.fasta.gz">
+      <size>32692271968</size>
+      <verification>
+        <hash type="md5">9410e1bb6269000a1b1c332854c75322</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/uniref90.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="uniref90.dtd">
+      <size>1755</size>
+      <verification>
+        <hash type="md5">e430170efa7324b6aef96342a25b90c2</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/uniref90.dtd</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.dtd</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.dtd</url>
+      </resources>
+    </file>
+  <file name="uniref90.xml.gz">
+      <size>46289824404</size>
+      <verification>
+        <hash type="md5">61325a8cb90d8f8963b0a57077b67b2b</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/uniref90.xml.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.xml.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.xml.gz</url>
+      </resources>
+    </file>
+  <file name="uniref90.release_note">
+      <size>311</size>
+      <verification>
+        <hash type="md5">067b0e18fd5bee7d5a508e92cddb8fd9</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/uniref90.release_note</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.release_note</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/uniref90.release_note</url>
+      </resources>
+    </file>
+  <file name="uniref.xsd">
+      <size>4422</size>
+      <verification>
+        <hash type="md5">958725cde03ccabedfc4872a0f3479ec</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/uniref/uniref90/uniref.xsd</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/uniref/uniref90/uniref.xsd</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref90/uniref.xsd</url>
+      </resources>
+    </file>
+  </files>
+</metalink>

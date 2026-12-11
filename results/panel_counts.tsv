@@ -1,0 +1,4 @@
+panel	n	pass_s4	rate
+controls_positive	278	276	0.9928
+negative_controls	5	0	0.0000
+decoys	1332	0	0.0000

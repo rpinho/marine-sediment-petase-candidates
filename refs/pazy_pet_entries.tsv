@@ -1,0 +1,315 @@
+pazy_id	uniprot	name	organism	domain	substrates	verified	seq_len	md5_ok
+1	A0A0K8P6T7	IsPETase	Pseudideonella sakaiensis	Bacteria	PEF,PET	True	290	True
+2	R4YKL9	PET5	Oleispira antarctica	Bacteria	PET	True	310	True
+3	A0A1Z2SIQ1	PET6	Vibrio gazogenes	Bacteria	PET	True	298	True
+4	A0A0G3BI90	PET12	Caldimonas brevitalea	Bacteria	PET	True	298	True
+5		PLE628	Marinobacter sp.	Bacteria	PBAT,PET	True	307	True
+6		PLE629	Marinobacter sp.	Bacteria	PBAT,PET	True	316	True
+7	E9KJL1	PpCutA	Ectopseudomonas oleovorans	Bacteria	PET	True	302	True
+9	A0A1H6AD45	PE-H	Halopseudomonas aestusnigri	Bacteria	PET,PUR	True	304	True
+10	A4Y035	PmC	Ectopseudomonas mendocina	Bacteria	PET	True	258	True
+11	P19833	Mors1	Moraxella sp. TA144	Bacteria	PBS,PEF,PET,PHA,PLA,PUR	True	319	True
+13		MG8	Pseudomonas sp.	Bacteria	PET	True	307	True
+14	A0ABY3Q520	EstB	Pseudomonas sp. B10	Bacteria	PET	True	218	True
+15	A0A1W6L588	RgPETase	Rhizobacter gummiphilus	Bacteria	PET	True	292	True
+16	G9BY57	LCC		Bacteria	PC,PEF,PET,PUR	True	293	True
+17	A0A2H5Z9R5	BhrPETase	bacterium HR29	Bacteria	PC,PET	True	293	True
+18	W0TJ64	Cut190	Saccharomonospora viridis	Bacteria	PET	True	304	True
+19	Q6A0I4	TfH	Thermobifida sp.	Bacteria	PBAT,PC,PEF,PET,PLA	True	301	True
+20	Q6A0I3	BTA-2	Thermobifida fusca	Bacteria	PET	True	301	True
+23	Q47RJ7	Tfu_0882	Thermobifida sp.	Bacteria	PET,PLA	True	319	True
+24	E5BBQ2	TfCut1	Thermobifida fusca	Bacteria	PET	True	319	True
+30	D1A9G5	Tcur_1278	Thermomonospora curvata	Bacteria	PET,PUR	True	289	True
+31	D1A2H1	Tcur0390	Thermomonospora curvata	Bacteria	PET,PUR	True	292	True
+32	H6WX58	Thh_Est	Thermobifida halotolerans	Bacteria	PET,PLA	True	262	True
+33	D4Q9N1	Est1	Thermobifida alba	Bacteria	PBAT,PBS,PET,PLA	True	296	True
+34		Tha_Cut1	Thermobifida alba	Bacteria	PET	True	262	True
+35	F7IX06	Est119	Thermobifida alba	Bacteria	PBAT,PBS,PET,PLA	True	300	True
+36	D7R6G8	BsEstB	Bacillus subtilis	Bacteria	PET	True	489	True
+37		PHL-7	Compost metagenome	None	PC,PEF,PET	True	259	True
+38		PET27	Aequorivita sp. CIP111184	Bacteria	PET,PUR	True	364	True
+39	A0A0C1F4U8	PET30	Kaistella jeonii	Bacteria	PET,PUR	True	366	True
+40	C3RYL0	PET2	Metagenome-derived with  no obvious affiliation	None	PET	True	308	True
+41	A0A497NK85	PET46	Candidatus Bathyarchaeota archaeon	Archaea	PET	True	262	True
+42	P41365	CalB	Moesziomyces antarcticus	Eukaryota	PC,PET,PUR	True	342	True
+43	P00590	FsC	Fusarium solani	Eukaryota	PA,PET	True	230	True
+44	A0A075B5G4	HiC	Mycothermus thermophilus	Eukaryota	PBAT,PEF,PET	True	194	True
+116	A0A7I8E2Z4	PBATHRf	Rhodococcoides fascians	Bacteria	PBAT,PBS,PET	True	216	True
+120		Cbotu_EstA	Clostridium botulinum	Bacteria	PBAT,PET	True	452	True
+132		101	Environmental sample	None	PET	True	302	True
+133		102	Environmental sample	None	PET	True	297	True
+134		202	Environmental sample	None	PET	True	380	True
+135		204	Thermofilum sp.	Archaea	PET	True	242	True
+136		211	Candidatus Bathyarchaeota archaeon	Archaea	PET	True	264	True
+137		214	Environmental sample	None	PET	True	240	True
+138		301	Environmental sample	None	PET	True	211	True
+139		305	Environmental sample	None	PET	True	232	True
+140		307	Environmental sample	None	PET	True	178	True
+141	A0A3L8BW54	403	Ketobacter sp.	Bacteria	PET	True	284	True
+142	A0A0N0MY27	405	Actinobacteria bacterium OK074	Bacteria	PET	True	275	True
+143	A0A1E4LW26	406	Comamonadaceae bacterium	Bacteria	PET	True	305	True
+144		407	Allorhizocola rhizosphaerae	Bacteria	PET	True	393	True
+145	A0A3L8BDT3	409	Ketobacter sp.	Bacteria	PET	True	269	True
+146		412	Ketobacter alkanivorans	Bacteria	PET	True	283	True
+147	E9UPM2	503	Nocardioidaceae bacterium	Bacteria	PET	True	259	True
+148		CtPl	Caldimonas taiwanensis	Bacteria	PET	True	270	True
+149	A0A1T4KK94	606	Marinactinospora thermotolerans	Bacteria	PET	True	263	True
+150	A0A0N0NEY5	607-Nsp	Actinobacteria bacterium OV320	Bacteria	PET	True	310	True
+151	A0A1I6NU60	611	Saccharopolyspora flava	Bacteria	PET	True	261	True
+152		701	Thermobifida fusca	Bacteria	PET	True	262	True
+154		711	Thermobifida cellulosilytica	Bacteria	PET	True	261	True
+171		PHL-2		Bacteria	PET	True	260	True
+172		PHL-1		Bacteria	PET	True	260	True
+173		PHL-3	Compost metagenome	Bacteria	PET	True	259	True
+174		PHL-4	Compost metagenome	None	PET	True	257	True
+175		PHL-5	Compost metagenome	None	PET	True	257	True
+176		PHL-6	Compost metagenome	None	PET	True	257	True
+177	A0A5P3LVN0	Sub1	Streptomyces scabiei	Bacteria	PET	True	186	True
+178	A0A1W6L438	RgCut-2	Rhizobacter gummiphilus	Bacteria	PET	True	279	True
+179	A0A078MGG8	PsCut	Pseudomonas saudimassiliensis	Bacteria	PET	True	302	True
+180	A0A031MKR8	PbauzCut	Halopseudomonas bauzanensis	Bacteria	PET	True	302	True
+182	X0BTD8	FoCut5a	Fusarium oxysporum	Eukaryota	PET	True	230	True
+183	V2XFA5	MRCUT1	Moniliophthora roreri	Eukaryota	PET	True	203	True
+184	E8U721	PET1	Deinococcus maricopensis	Bacteria	PBS,PET,PHA,PLA,PUR	True	315	True
+185	A0A679PDB4	SM14est	Streptomyces sp. SM14	Bacteria	PET	True	284	True
+195	A0A1F4JXW8	BurPL	Burkholderiales bacterium	Bacteria	PET	True	426	True
+196		PET40	Amycolatopsis bacterium	Bacteria	PET,PUR	True	263	True
+197	Q8RR62	PbsA	Acidovorax delafieldii	Bacteria	PBS,PET	True	304	True
+200	A0A1I6BKY1	Hfor_PE-H	Halopseudomonas formosensis	Bacteria	PET,PUR	True	304	True
+201		PaCut	Aquipseudomonas alcaligenes	Bacteria	PET	True	298	True
+209		Lip4_120	Caldibacillus thermoamylovorans	Bacteria	PET	True	417	True
+210	A0A090KQ36	Est8_89	Caldibacillus thermoamylovorans	Bacteria	PET	True	266	True
+211		Est11_32	Caldibacillus thermoamylovorans	Bacteria	PET	True	256	True
+212		Est18_23	Caldibacillus thermoamylovorans	Bacteria	PET	True	491	True
+213	A0A090IVG8	Ces19_14	Caldibacillus thermoamylovorans	Bacteria	PET	True	240	True
+214		Ces39_5	Caldibacillus thermoamylovorans	Bacteria	PET	True	249	True
+215	A0A1M7II12	CaPETase	Cryptosporangium aurantiacum	Bacteria	PET	True	299	True
+223	A0A413UCA3	HG-2	Holdemanella biformis	Bacteria	PET	True	259	True
+224		HG-3	Clostridiales bacterium AM23-16LB	Bacteria	PET	True	270	True
+225	A0A150JTB6	HG-4	Heyndrickxia coagulans	Bacteria	PET	True	254	True
+226		HG-5	Longicatena bacterium	Bacteria	PET	True	313	True
+227		jmPE13	Pseudomonas sp.	Bacteria	PBAT,PET	True	273	True
+228		jmPE14	Pseudomonas sp.	Bacteria	PBAT,PET	True	271	True
+230		TaC	Thermocarpiscus australiensis	Eukaryota	PET	True	228	True
+231	A0A9P9DYB3	DmC	Dactylonectria macrodidyma	Eukaryota	PET	True	238	True
+232		RtC	Remersonia thermophila	Eukaryota	PET	True	231	True
+235		LipMRD9	Bacillus safensis	Bacteria	PET	True	215	True
+236		dsPETase01	Aeromicrobium sp.	Bacteria	PET	True	287	True
+237		dsPETase05	Gammaproteobacteria bacterium	Bacteria	PET	True	301	True
+238		dsPETase06	Pseudomonadota bacterium	Bacteria	PET	True	292	True
+240		Dkca1	Dietzia kunjamensis	Bacteria	PET	True	462	True
+241		PpPETase	Pseudomonas paralcaligenes	Bacteria	PET	True	298	True
+242	A0A514JZP5	ScPETase	Streptomyces calvus	Bacteria	PET	True	300	True
+243		HGMP01			PET	True	275	True
+244		PD3	Brucella anthropi	Bacteria	PET	True	352	True
+256		APET-5	Lentzea guizhouensis	Bacteria	PET	True	278	True
+257	A0ABS4TKU6	KbPETase	Kibdelosporangium banguiense	Bacteria	PET	True	254	True
+258		APET-15	Actinomadura atramentaria	Bacteria	PET	True	259	True
+259		APET-17	Rhizobacter sp.	Bacteria	PET	True	263	True
+260	A0A3D9SRH8	APET-19	Thermomonospora umbrina	Bacteria	PET	True	254	True
+261		APET-20	Solirubrobacteraceae bacterium	Bacteria	PET	True	267	True
+262		APET-23	Alphaproteobacteria bacterium	Bacteria	PET	True	326	True
+263		APET-24	Actinomadura flavalba	Bacteria	PET	True	248	True
+264		APET-25	Actinophytocola sp.	Bacteria	PET	True	256	True
+265	A0A919PNJ3	APET-26	Dactylosporangium siamense	Bacteria	PET	True	242	True
+266	A0A2P4EQG9	APET-27	Halopseudomonas oceani	Bacteria	PET	True	253	True
+267		APET-28	Cellvibrionaceae bacterium	Bacteria	PET	True	244	True
+268		APET-29	Gammaproteobacteria bacterium	Bacteria	PET	True	276	True
+269		APET-32	Oleibacter sp. HI0075	Bacteria	PET	True	263	True
+270	A0A1H3QT72	Mipa-P	Micromonospora pattaloongensis	Bacteria	PET	True	294	True
+271	A0A1H3K3E8	1628	Micromonospora pattaloongensis	Bacteria	PET	True	463	True
+272		1611	Micromonospora ureilytica	Bacteria	PET	True	465	True
+273		1625	Plantactinospora sp. CNZ320	Bacteria	PET	True	468	True
+274		1603	Micromonospora arborensis	Bacteria	PET	True	465	True
+275		1663	Kibdelosporangium aridum	Bacteria	PET	True	289	True
+276	A0A3E0H050	Kubu-P	Kutzneria buriramensis	Bacteria	PET	True	288	True
+277		1538	Plantactinospora sp. B6F1	Bacteria	PET	True	472	True
+278		1465	Saccharothrix sp. CB00851	Bacteria	PET	True	415	True
+279	A0A1C4XDC9	1621	Micromonospora chokoriensis	Bacteria	PET	True	465	True
+280	I0L7L7	1617	Micromonospora lupini	Bacteria	PET	True	465	True
+281		1534	Micromonospora sp. NRRL B-16802	Bacteria	PET	True	469	True
+282		1489	Micromonospora sp. KC723	Bacteria	PET	True	447	True
+283		1521	Micromonospora sp. KC213	Bacteria	PET	True	443	True
+284		1525	Verrucosispora sp. CNZ293	Bacteria	PET	True	444	True
+285	A0A4R4PH12	1468	Kribbella albertanoniae	Bacteria	PET	True	444	True
+286		1507	Catellatospora sichuanensis	Bacteria	PET	True	275	True
+287		1491	Saccharothrix sp. NRRL B-16348	Bacteria	PET	True	455	True
+288		1821	Streptomyces violaceusniger	Bacteria	PET	True	378	True
+289		1477	Streptomyces sp. RP5T	Bacteria	PET	True	315	True
+290		1482	Saccharothrix saharensis	Bacteria	PET	True	413	True
+291		1522	Catellatospora paridis	Bacteria	PET	True	276	True
+292	A0A9X0I4X4	1546	Micromonospora sp. (multispecies)	Bacteria	PET	True	448	True
+293		385	Thermoactinospora rubra	Bacteria	PET	True	272	True
+294	A0A5C4QSJ8	1642	Micromonospora orduensis	Bacteria	PET	True	465	True
+295		917	Actinomadura	Bacteria	PET	True	297	True
+296		1537	Streptomyces sp. CB00455	Bacteria	PET	True	425	True
+297		1519	Verrucosispora sp. SN26_14.1	Bacteria	PET	True	426	True
+298	A0A0F0GA73	1678	Lentzea aerocolonigenes	Bacteria	PET	True	424	True
+299		1496	Streptomyces acidiscabies	Bacteria	PET	True	304	True
+300	A0A1B2HNS7	1169	Lentzea guizhouensis	Bacteria	PET	True	276	True
+301	A0A4Q7UDQ3	1637	Micromonospora violae	Bacteria	PET	True	462	True
+302		1463	Dactylosporangium aurantiacum	Bacteria	PET	True	265	True
+303		1545	Micromonospora sediminimaris	Bacteria	PET	True	467	True
+304		554	Amycolatopsis kentuckyensis	Bacteria	PET	True	309	True
+305	A0A316HUR8	1573	Lentzea atacamensis	Bacteria	PET	True	422	True
+306		1654	Crossiella equi	Bacteria	PET	True	418	True
+307		1555	Streptomyces achromogenes	Bacteria	PET	True	348	True
+308	A0A1C4XD55	1591	Micromonospora haikouensis	Bacteria	PET	True	463	True
+309		1620	Micromonospora saelicesensis	Bacteria	PET	True	461	True
+310	A0A0L6CLF9	1240	Luteipulveratus halotolerans	Bacteria	PET	True	303	True
+311		1594	Micromonospora carbonacea	Bacteria	PET	True	463	True
+312		1457	Amycolatopsis vastitatis	Bacteria	PET	True	302	True
+313		247	Steroidobacter cummioxidans	Bacteria	PET	True	288	True
+314		1641	Micromonospora coriariae	Bacteria	PET	True	460	True
+315	A0A543A134	1309	Nocardioides albertanoniae	Bacteria	PET	True	286	True
+316	A0A3N2H5C7	414	Amycolatopsis bacterium	Bacteria	PET	True	289	True
+317	A0A1W1ZJY9	1506	Lentzea albidocapillata	Bacteria	PET	True	436	True
+318		1493	Micromonospora sp. KC606	Bacteria	PET	True	454	True
+319	A0A4Q7KGM3	1395	Herbihabitans rhizosphaerae	Bacteria	PET	True	288	True
+320		1478	Streptomyces ipomoeae	Bacteria	PET	True	331	True
+321		1571	Micromonospora inaquosa	Bacteria	PET	True	329	True
+322		169	Microbispora sp. GKU 823	Bacteria	PET	True	308	True
+323		1638	Actinoplanes subtropicus	Bacteria	PET	True	277	True
+324		1868	Microbispora triticiradicis	Bacteria	PET	True	436	True
+325		1718	Kutzneria sp. 744	Bacteria	PET	True	337	True
+326		401	Micromonospora chalcea	Bacteria	PET	True	296	True
+327		1392	Streptomyces sp. MA5143a	Bacteria	PET	True	287	True
+328	A0A420F8B0	486	Micromonospora globbae	Bacteria	PET	True	300	True
+329		1424	Actinokineospora spheciospongiae	Bacteria	PET	True	316	True
+330		1475	Lentzea kentuckyensis	Bacteria	PET	True	375	True
+331		282	Amycolatopsis arida	Bacteria	PET	True	299	True
+332		1635	Micromonospora sp. HM134	Bacteria	PET	True	487	True
+333		1228	Actinokineospora iranica	Bacteria	PET	True	281	True
+334	A0A101UPP1	1876	Streptomyces dysideae	Bacteria	PET	True	423	True
+335	A0A2P4UJS9	1340	Actinomadura rubteroloni	Bacteria	PET	True	298	True
+336		191	Streptomyces sp. SCA2-2	Bacteria	PET	True	316	True
+337	A0A1H6C9P0	PC3	Thermomonospora echinospora	Bacteria	PET	True	292	True
+338	A0A3R9F716	PC4	Amycolatopsis eburnea	Bacteria	PET	True	309	True
+339	A0A1Q9LLU8	PC5	Actinokineospora bangkokensis	Bacteria	PET	True	307	True
+340	A0A147KJY8	PC6	Thermobifida cellulosilytica	Bacteria	PET	True	300	True
+341		PC8	Pseudomonadales bacterium	Bacteria	PET	True	303	True
+381	C7QZV3	DP003	Jonesia denitrificans	Bacteria	PET	True	259	True
+382		DP006	Actinokineospora alba	Bacteria	PET	True	263	True
+383	W7IW76	DP007	Actinokineospora spheciospongiae	Bacteria	PET	True	266	True
+384	A0A4Q7L5W5	DP008	Herbihabitans rhizosphaerae	Bacteria	PET	True	264	True
+385	A0A6I4MG66	DP016	Actinomadura physcomitrii	Bacteria	PET	True	280	True
+386	A0ABR7LG92	DP017	Actinokineospora xionganensis	Bacteria	PET	True	257	True
+387		DP021	Dactylosporangium sp.	Bacteria	PET	True	395	True
+388		DP038	Rhizobacter sp.	Bacteria	PET	True	266	True
+389	A0A1W6L7G8	DP039	Rhizobacter gummiphilus	Bacteria	PET	True	267	True
+390	W7J542	DP040	Actinokineospora spheciospongiae	Bacteria	PET	True	269	True
+391		DP043	Actinoplanes sp. DH11	Bacteria	PET	True	269	True
+392	A0A6I4W9J4	DP054	Actinomadura rayongensis	Bacteria	PET	True	261	True
+393		DP056		Bacteria	PET	True	263	True
+394		DP057	Acidimicrobiales bacterium	Bacteria	PET	True	287	True
+395		DP059		Bacteria	PET	True	392	True
+396		DP061	Paractinoplanes polyasparticus	Bacteria	PET	True	404	True
+397		DP068		Bacteria	PET	True	420	True
+398	A0A7X0EU44	DP078	Pseudomonas fluvialis	Bacteria	PET	True	273	True
+399		DP080	Thermoleophilaceae bacterium	Bacteria	PET	True	259	True
+400		DP081		Bacteria	PET	True	425	True
+401	A0ABQ3Z6H3	DP082	Paractinoplanes durhamensis	Bacteria	PET	True	259	True
+402		DP084	Hamadaea sp.	Bacteria	PET	True	257	True
+403		DP089	Promicromonospora panici	Bacteria	PET	True	257	True
+404		DP090	Streptomyces sp. ST2-7A	Bacteria	PET	True	268	True
+405	A0A5N6AZJ9	DP092	Microbispora catharanthi	Bacteria	PET	True	417	True
+406		ESM006	Saccharothrix sp. S26	Bacteria	PET	True	405	True
+407		ESM010	Microbispora sp. (multispecies)	Bacteria	PET	True	423	True
+408		ESM012	Solwaraspora sp. WMMA2059	Bacteria	PET	True	401	True
+409	A0A941ALA2	ESM021	Microbispora oryzae	Bacteria	PET	True	398	True
+410		ESM024	Microbispora triticiradicis	Bacteria	PET	True	432	True
+411		ESM026	Microbispora sp. ATCC PTA-5024	Bacteria	PET	True	416	True
+412	A0A6V8KV47	ESM033	Phytohabitans rumicis	Bacteria	PET	True	380	True
+413		ESM035	Saccharothrix deserti	Bacteria	PET	True	382	True
+414		ESM038	Microbispora sp. H10830	Bacteria	PET	True	417	True
+415		ESM043	Streptomyces sp. NRRL F-5123	Bacteria	PET	True	402	True
+416		ESM045	Rhizobacter sp.	Bacteria	PET	True	256	True
+417		ESM050	Acidimicrobiales bacterium	Bacteria	PET	True	244	True
+418		ESM052	Paractinoplanes deccanensis	Bacteria	PET	True	417	True
+419	A0A6V8KDL4	ESM058	Phytohabitans houttuyneae	Bacteria	PET	True	412	True
+420		ESM059	Micromonospora craterilacus	Bacteria	PET	True	409	True
+421		ESM060	Paractinoplanes rishiriensis	Bacteria	PET	True	381	True
+422	A0ABS0HAQ4	ESM061	Plantactinospora alkalitolerans	Bacteria	PET	True	293	True
+423	A0A561VZY8	ESM062	Micromonospora taraxaci	Bacteria	PET	True	412	True
+424	A0ABQ5R2R9	ESM064	Phytohabitans aurantiacus	Bacteria	PET	True	374	True
+425		ESM065	Micromonospora qiuiae	Bacteria	PET	True	270	True
+426		ESM069	Micromonospora saelicesensis	Bacteria	PET	True	408	True
+427		ESM070	Micromonospora sp. AKA109	Bacteria	PET	True	400	True
+428	A0A1C5JVZ6	ESM080	Micromonospora rifamycinica	Bacteria	PET	True	419	True
+429		ESM081	Micromonospora sp. CPCC 205371	Bacteria	PET	True	375	True
+430		ESM082	Dactylosporangium vinaceum	Bacteria	PET	True	251	True
+431		ESM084	Actinoallomurus spadix	Bacteria	PET	True	375	True
+432	A0A917UAD8	ESM090	Dactylosporangium sucinum	Bacteria	PET	True	251	True
+433	A0A919PGK4	ESM093	Dactylosporangium siamense	Bacteria	PET	True	251	True
+434		ESM096	Pseudomonas subflava	Bacteria	PET	True	273	True
+435	A0A9W6KVP5	ESM097	Dactylosporangium vinaceum subsp. matsuzakiense	Bacteria	PET	True	400	True
+436		ESM101	Micromonospora sp. RL09-050-HVF-A	Bacteria	PET	True	420	True
+437		ESM121	Micromonospora sp. D93	Bacteria	PET	True	337	True
+438		ESM128	Verrucosispora sp. WMMA2121	Bacteria	PET	True	256	True
+439		ESM130	Micromonospora sp. MH99	Bacteria	PET	True	416	True
+440		ESM136	Actinoplanes ianthinogenes	Bacteria	PET	True	397	True
+441		ESM139	Amycolatopsis sp. CA-128772	Bacteria	PET	True	313	True
+442		ESM140	Amycolatopsis sp. WQ 127309	Bacteria	PET	True	260	True
+443	A0A8J3NIL5	ESM144	Catellatospora bangladeshensis	Bacteria	PET	True	251	True
+444	A0A919NVN0	ESM156	Paractinoplanes tereljensis	Bacteria	PET	True	262	True
+445	A0A317D8W8	ESM157	Micromonospora acroterricola	Bacteria	PET	True	275	True
+446	A0A8J3Q2S4	ESM159	Rhizocola hellebori	Bacteria	PET	True	257	True
+447	A0A239PER3	ESM160	Asanoa hainanensis	Bacteria	PET	True	256	True
+448	A0A1H5ATK4	ESM167	Amycolatopsis tolypomycina	Bacteria	PET	True	260	True
+449		ESM169	Rhizobacter sp.	Bacteria	PET	True	266	True
+450		ESM173	Micromonospora sp. CP22	Bacteria	PET	True	414	True
+451	A0A8J3LA20	ESM177	Catellatospora methionotrophica	Bacteria	PET	True	251	True
+452	A0A1I4Q7B4	ESM186	Halopseudomonas yangmingensis	Bacteria	PET	True	277	True
+453		TEP010	Verrucosispora sioxanthis	Bacteria	PET	True	409	True
+454		TEP014	Thermobifida cellulosilytica	Bacteria	PET	True	261	True
+455		TEP024	Streptomyces sp. A012304	Bacteria	PET	True	402	True
+456		TEP037		Bacteria	PET	True	259	True
+457		TEP041	Crossiella sp. SN42	Bacteria	PET	True	266	True
+458		TEP054	Dactylosporangium aurantiacum	Bacteria	PET	True	421	True
+459		TEP061	Microbispora rosea subsp. aerata	Bacteria	PET	True	256	True
+460		TEP067	Actinomadura sp. K4S16	Bacteria	PET	True	279	True
+461		TEP083	Micromonosporaceae bacterium	Bacteria	PET	True	291	True
+462		TEP091	Cellulomonas iranensis	Bacteria	PET	True	255	True
+463	A0ABQ4E7M7	TEP092	Plantactinospora endophytica	Bacteria	PET	True	414	True
+464	A0A243SAH7	TEP097	Streptomyces swartbergensis	Bacteria	PET	True	402	True
+465		TEP101	Actinomadura atramentaria	Bacteria	PET	True	272	True
+466		TEP102	Streptomyces sp. V2	Bacteria	PET	True	402	True
+467		TEP103	Kutzneria sp. CA-103260	Bacteria	PET	True	248	True
+468	A0A5M7BCA1	TEP105	Saccharopolyspora hirsuta	Bacteria	PET	True	261	True
+469	A0ABS4TWQ7	TEP109	Kibdelosporangium banguiense	Bacteria	PET	True	261	True
+470		TEP111	Micromonospora carbonacea	Bacteria	PET	True	411	True
+471		TEP114	Actinoallomurus spadix	Bacteria	PET	True	377	True
+472		TEP163	Streptomyces sp. TRM70350	Bacteria	PET	True	392	True
+473		TEP164	Crossiella sp. SN42	Bacteria	PET	True	403	True
+474		TEP165	Micromonospora sp. HM5-17	Bacteria	PET	True	391	True
+475		TEP168	Micromonospora lutea	Bacteria	PET	True	414	True
+476	A0ABV8LVF2	TEP178	Hamadaea flava	Bacteria	PET	True	257	True
+477		TEP181	Actinoplanes ianthinogenes	Bacteria	PET	True	412	True
+478		TEP189	Acidimicrobiales bacterium	Bacteria	PET	True	242	True
+479		TEP194	Sphaerisporangium fuscum	Bacteria	PET	True	261	True
+480	A0A1W2FU08	KaPETase	Kibdelosporangium aridum	Bacteria	PET	True	286	True
+481		Sis			PET	True	282	True
+483		DIEGO	uncultured bacterium	Bacteria	PET	True	293	True
+484		TA21	Thermoleophilum album	Bacteria	PET,PLA	True	352	True
+485		TA26	Thermoleophilum album	Bacteria	PET	True	321	True
+486		TA29	Thermoleophilum album	Bacteria	PET,PLA	True	296	True
+489		GuaPA	uncultured Candidatus Bathyarchaeia archaeon	Archaea	PET	True	299	True
+494	A0A4P1LYH5	E4	Altericroceibacterium indicum	Bacteria	PET	True	191	True
+495		PET93	Maribacter dokdonensis	Bacteria	PET	True	434	True
+496		PET94	Arenibacter palladensis	Bacteria	PET	True	408	True
+523		bbPET0069	Unidentified soil bacterium (bbPET0069 source)	Bacteria	PET	True	260	True
+524		HaloPETase1	Pseudomonadales bacterium	Bacteria	PET	True	289	True
+525		HaloPETase2	Halopseudomonas sabulinigri	Bacteria	PET	True	289	True
+526		HaloPETase3	Halopseudomonas sabulinigri	Bacteria	PET	True	290	True
+527		HaloPETase4	Halopseudomonas sabulinigri	Bacteria	PET	True	288	True
+528		HaloPETase5	Halopseudomonas sabulinigri	Bacteria	PET	True	305	True
+529		HaloPETase6	Halopseudomonas sabulinigri	Bacteria	PET	True	301	True
+530		BhEstB	Bacillus halotolerans	Bacteria	PET	True	486	True
+531	A0A7D9N824	LactoPETase	Lactobacillus johnsonii	Bacteria	PET	True	249	True
+532		LipBv	Bacillus sp. MSP13	Bacteria	PET	True	212	True
+533		LipSh1	Staphylococcus hominis	Bacteria	PET	True	766	True
+534		LipSh2	Staphylococcus hominis	Bacteria	PET	True	755	True
+535		LipSh3	Staphylococcus hominis	Bacteria	PET	True	755	True
+536	Q92KS5	SM0281	Sinorhizobium meliloti	Bacteria	PET,PLA	True	280	True
+537		NmCut	Neptunicella plasticusilytica	Bacteria	PET	True	279	True
+538		R75estA	Stutzerimonas sp. R75	Bacteria	PET	True	282	True

@@ -1,0 +1,65 @@
+rep_id	genome	lineage	completeness	contamination	genome_type	country	study_accession	mgnify_cluster_members	distinct_genomes
+MGYG000523902_01258	MGYG000523902	d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA12014;s__UBA12014 sp029248335	83.77	1.21	MAG	Peru	SRP167423	3	3
+MGYG000520477_00087	MGYG000520477	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Gordonia;s__Gordonia hongkongensis	100	0.11	Isolate	India	PRJNA302100	5	5
+MGYG000528075_01276	MGYG000528075	d__Archaea;p__Asgardarchaeota;c__Lokiarchaeia;o__Sigynarchaeales;f__SOKP01;g__FT1-020;s__	83.09	3.49	MAG	not provided	SRP534029	1	1
+MGYG000518975_01584	MGYG000518975	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__	98.15	0.77	MAG	South Korea	ERP159554	2	2
+MGYG000526602_00692	MGYG000526602	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas_E;s__Pseudomonas_E sp041592855	81.73	3.83	MAG	China	PRJNA1129210	1	1
+MGYG000518884_01500	MGYG000518884	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__JACZST01;s__JACZST01 sp964195155	90.12	1.24	MAG	Arctic Ocean	ERP159554	3	3
+MGYG000519229_00060	MGYG000519229	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__JAWVZH01;s__	58.52	0.25	MAG	China	ERP169165	1	1
+MGYG000525462_07770	MGYG000525462	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces hirsutus	100	1.83	MAG	US	SRP509200	58	52
+MGYG000523605_02630	MGYG000523605	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__UBA9145;s__UBA9145 sp022566775	86.09	1.5	MAG	Pacific Ocean	SRP287332	2	2
+MGYG000525026_00557	MGYG000525026	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Quadrisphaeraceae;g__Pseudokineococcus;s__Pseudokineococcus marinus	96.06	0.03	Isolate	South Korea	PRJNA1087084	1	1
+MGYG000524017_04227	MGYG000524017	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sediminis	100	0.16	Isolate	China	PRJNA646947	2	2
+MGYG000520796_03003	MGYG000520796	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium palauense	100	2.2	Isolate	Palau	PRJNA401517	1	1
+MGYG000518994_01914	MGYG000518994	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__SG8-38;g__SG8-38;s__	92.12	2.63	MAG	South Korea	ERP159554	1	1
+MGYG000525484_08079	MGYG000525484	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces massasporeus	100	0.19	MAG	US	SRP509200	1	1
+MGYG000528014_04857	MGYG000528014	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium neoaurum	100	0.04	Isolate	South Korea	PRJNA1173911	2	2
+MGYG000520873_03257	MGYG000520873	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Arenibacter;s__Arenibacter hampyeongensis	100	0.77	MAG	South Korea	PRJNA419854	21	21
+MGYG000520796_03973	MGYG000520796	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium palauense	100	2.2	Isolate	Palau	PRJNA401517	3	3
+MGYG000524623_01501	MGYG000524623	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp018401645	85.5	2.94	MAG	Baltic Sea	PRJNA891615	2	2
+MGYG000526531_01987	MGYG000526531	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__DSM-6294;g__Thalassolituus;s__Thalassolituus sp950066645	76.28	2.07	MAG	China	PRJNA1129210	5	3
+MGYG000520514_00783	MGYG000520514	d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SG8-52-3;s__SG8-52-3 sp001595915	78.98	1.04	MAG	US	PRJNA270657	9	8
+MGYG000524899_01471	MGYG000524899	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp030666145	59.94	1.11	MAG	Pacific Ocean	SRP485274	10	10
+MGYG000528014_01223	MGYG000528014	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium neoaurum	100	0.04	Isolate	South Korea	PRJNA1173911	1	1
+MGYG000528881_00044	MGYG000528881	d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__Smithellaceae;g__UBA8904;s__	100	3.99	MAG	not provided	ERP166174	1	1
+MGYG000524457_01869	MGYG000524457	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp031845365	99.93	0.55	Isolate	Bahamas	SRP479594	2	1
+MGYG000528677_02443	MGYG000528677	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__JACZST01;s__JACZST01 sp964195125	86	3.64	MAG	not provided	ERP161180	7	7
+MGYG000527508_02123	MGYG000527508	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Ketobacteraceae;g__Ketobacter;s__Ketobacter sp041626995	96.12	1.08	MAG	China	PRJNA1129210	1	1
+MGYG000522149_00298	MGYG000522149	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Halopseudomonas;s__Halopseudomonas sabulinigri_A	99.54	0.33	MAG	Arctic Ocean	SRP154410	36	28
+MGYG000525463_03488	MGYG000525463	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Nocardia;s__Nocardia asteroides	100	0.11	MAG	US	SRP509200	1	1
+MGYG000523923_00453	MGYG000523923	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Ketobacteraceae;g__Ketobacter;s__Ketobacter alkanivorans	95.45	1.61	MAG	Peru	SRP167423	1	1
+MGYG000523923_01808	MGYG000523923	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Ketobacteraceae;g__Ketobacter;s__Ketobacter alkanivorans	95.45	1.61	MAG	Peru	SRP167423	7	7
+MGYG000520496_03183	MGYG000520496	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Micromonospora;s__Micromonospora rifamycinica	99.99	0	Isolate	China	PRJNA309600	7	7
+MGYG000525290_02238	MGYG000525290	d__Bacteria;p__Gemmatimonadota;c__Gemmatimonadetes;o__Longimicrobiales;f__UBA6960;g__UBA822;s__UBA822 sp039590375	79.25	2.96	MAG	China	SRP376424	6	6
+MGYG000525479_05827	MGYG000525479	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Streptosporangium;s__Streptosporangium sp040648855	99.69	3.63	MAG	US	SRP509200	1	1
+MGYG000527054_00427	MGYG000527054	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Psychrobacter;s__Psychrobacter maritimus	99.96	0.07	MAG	China	PRJNA1129210	5	5
+MGYG000528014_04855	MGYG000528014	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium neoaurum	100	0.04	Isolate	South Korea	PRJNA1173911	1	1
+MGYG000528885_03067	MGYG000528885	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	93.88	0.25	MAG	not provided	ERP166174	1	1
+MGYG000529094_01965	MGYG000529094	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	99.83	1.48	MAG	not provided	ERP166174	6	6
+MGYG000520796_00893	MGYG000520796	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium palauense	100	2.2	Isolate	Palau	PRJNA401517	10	9
+MGYG000519725_04026	MGYG000519725	d__Bacteria;p__Desulfobacterota;c__DSWW01;o__DSWW01;f__DSWW01;g__S015-6;s__S015-6 sp030145435	87.95	3.6	MAG	Antarctica	ERP170871	3	3
+MGYG000529071_00998	MGYG000529071	d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__SZUA-161;f__SpSt-899;g__JBGLNL01;s__	94.96	3.15	MAG	not provided	ERP166174	1	1
+MGYG000528701_00131	MGYG000528701	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp964195655	66.19	0.06	MAG	not provided	ERP161180	13	10
+MGYG000521002_00745	MGYG000521002	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__SZUA-442;s__SZUA-442 sp003235475	95.65	0.82	MAG	Atlantic Ocean	SRP107083	2	2
+MGYG000528701_02254	MGYG000528701	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp964195655	66.19	0.06	MAG	not provided	ERP161180	2	2
+MGYG000520496_04699	MGYG000520496	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Micromonospora;s__Micromonospora rifamycinica	99.99	0	Isolate	China	PRJNA309600	1	1
+MGYG000522102_02751	MGYG000522102	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudohongiellaceae;g__Pseudohongiella;s__Pseudohongiella sp011050365	95.15	0.35	MAG	Arctic Ocean	SRP154410	2	2
+MGYG000529094_00726	MGYG000529094	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	99.83	1.48	MAG	not provided	ERP166174	2	2
+MGYG000524380_00682	MGYG000524380	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__SZUA-442;s__SZUA-442 sp030066265	90.79	1.15	MAG	French Polynesia	SRP253218	4	4
+MGYG000521599_01446	MGYG000521599	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Prescottella;s__Prescottella agglutinans	100	0.27	MAG	Vietnam	PRJNA504549	2	2
+MGYG000529039_00345	MGYG000529039	d__Bacteria;p__Spirochaetota;c__UBA4802;o__UBA4802;f__UBA5550;g__;s__	95.01	2.51	MAG	not provided	ERP166174	1	1
+MGYG000524459_04143	MGYG000524459	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp031845405	98.62	0.28	Isolate	US	SRP479594	1	1
+MGYG000524459_01078	MGYG000524459	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp031845405	98.62	0.28	Isolate	US	SRP479594	2	1
+MGYG000522703_00604	MGYG000522703	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Nocardiopsis;s__Nocardiopsis sp018207095	100	0	Isolate	Malaysia	PRJNA453480	14	9
+MGYG000524017_05389	MGYG000524017	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sediminis	100	0.16	Isolate	China	PRJNA646947	1	1
+MGYG000528915_01875	MGYG000528915	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA11373;g__;s__	82.53	3.63	MAG	not provided	ERP166174	1	1
+MGYG000519233_01862	MGYG000519233	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__JAAETI01;s__	92.94	1.26	MAG	China	ERP169165	3	3
+MGYG000528014_01421	MGYG000528014	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium neoaurum	100	0.04	Isolate	South Korea	PRJNA1173911	5	2
+MGYG000523952_02998	MGYG000523952	d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__Desulfosarcinaceae;g__UBA2230;s__UBA2230 sp024230435	100	1.54	MAG	Peru	SRP167423	1	1
+MGYG000524459_03067	MGYG000524459	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp031845405	98.62	0.28	Isolate	US	SRP479594	3	1
+MGYG000525463_02992	MGYG000525463	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Nocardia;s__Nocardia asteroides	100	0.11	MAG	US	SRP509200	1	1
+MGYG000519256_01827	MGYG000519256	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__UBA5794;s__	96.54	0.65	MAG	China	ERP169165	1	1
+MGYG000525477_04680	MGYG000525477	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces albidoflavus	100	0.28	MAG	US	SRP509200	1	1
+MGYG000520796_04792	MGYG000520796	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium palauense	100	2.2	Isolate	Palau	PRJNA401517	2	2
+MGYG000528701_01041	MGYG000528701	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp964195655	66.19	0.06	MAG	not provided	ERP161180	3	2
+MGYG000525463_04631	MGYG000525463	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Nocardia;s__Nocardia asteroides	100	0.11	MAG	US	SRP509200	1	1

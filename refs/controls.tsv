@@ -1,0 +1,315 @@
+uniprot	pazy_id	enzyme_name	organism	tier	in_scope	seq_len	md5	uniprot_status	note
+A0A0K8P6T7	1	IsPETase	Pseudideonella sakaiensis	primary	yes	290	df38ea060b5dad0dfc9a593e4dce333c	current	named control; IsPETase
+R4YKL9	2	PET5	Oleispira antarctica	pazy	yes	310	e0db2a4f62c16fd0850cb05f28dbe103	current	
+A0A1Z2SIQ1	3	PET6	Vibrio gazogenes	pazy	yes	298	10e219e71a25db666947cbd3afc63123	current	
+A0A0G3BI90	4	PET12	Caldimonas brevitalea	pazy	yes	298	9b361d2c16557499693210de2a8a01b4	current	
+PAZy5	5	PLE628	Marinobacter sp.	pazy	yes	307	15938ddd57d7448aa110a9139193c91b	current	
+PAZy6	6	PLE629	Marinobacter sp.	pazy	yes	316	fe08eef9c8f87d7d57af2914ff906b14	current	
+E9KJL1	7	PpCutA	Ectopseudomonas oleovorans	pazy	yes	302	c4c87c36c70a8f1b15d4f8d38155f609	current	
+A0A1H6AD45	9	PE-H	Halopseudomonas aestusnigri	pazy	yes	304	b96e3838fee9bee7a9d7d7d57eda9386	current	
+A4Y035	10	PmC	Ectopseudomonas mendocina	pazy	yes	258	fcafc8f695c58e71718b19c1a7c315ba	current	
+P19833	11	Mors1	Moraxella sp. TA144	pazy	yes	319	6c92a78329d5a05cad38caf62075d747	current	
+PAZy13	13	MG8	Pseudomonas sp.	pazy	yes	307	2b913d598a604cd64df1b67d929b5d6f	current	
+A0A1W6L588	15	RgPETase	Rhizobacter gummiphilus	pazy	yes	292	4307017d78508de526bb8422be94a4c4	current	
+G9BY57	16	LCC		primary	yes	293	1b0d2c147b96bad033703fb124a50764	current	named control; LCC
+A0A2H5Z9R5	17	BhrPETase	bacterium HR29	pazy	yes	293	4dfca93c424da8986ee3fb484d868de2	current	
+W0TJ64	18	Cut190	Saccharomonospora viridis	secondary	yes	304	a5e57aa9699b655bb23f42f50c4debb3	current	named control; Cut190
+Q6A0I4	19	TfH	Thermobifida sp.	secondary	yes	301	a0445e5a5b156ccfedc088c49acfd84a	current	named control; TfCut2
+Q6A0I3	20	BTA-2	Thermobifida fusca	pazy	yes	301	cae1f0e206dd5d377dbfb013f72cd60c	current	
+Q47RJ7	23	Tfu_0882	Thermobifida sp.	pazy	yes	319	d357a79e14b6376e4d3557864252bfe8	current	
+E5BBQ2	24	TfCut1	Thermobifida fusca	pazy	yes	319	4d6c690dd47d3941954de2c9d2abaf2f	current	
+D1A9G5	30	Tcur_1278	Thermomonospora curvata	pazy	yes	289	be8748feeb335dbb23ea57c0ca66828f	current	
+D1A2H1	31	Tcur0390	Thermomonospora curvata	pazy	yes	292	95b8c354124ce6fc0e73869c1285b609	current	
+H6WX58	32	Thh_Est	Thermobifida halotolerans	pazy	yes	262	761f31759bb5d73ea55282d40c050c2e	current	
+D4Q9N1	33	Est1	Thermobifida alba	pazy	yes	296	2b9fd2b29499ad2d285db6505328e11d	current	
+PAZy34	34	Tha_Cut1	Thermobifida alba	pazy	yes	262	5e3a225d0c4dad34e74078ea45904b70	current	
+F7IX06	35	Est119	Thermobifida alba	pazy	yes	300	c627badfbdd42acfa7664595a681b789	current	
+PAZy37	37	PHL-7	Compost metagenome	pazy	yes	259	553239996e512830a1db6b67fb4aa1c7	current	
+PAZy38	38	PET27	Aequorivita sp. CIP111184	pazy	yes	364	afb025038508228d84d2fe8c130d5d14	current	
+A0A0C1F4U8	39	PET30	Kaistella jeonii	pazy	yes	366	e6cfd2897ec399a6f1d3ec1c6a98cdb7	current	
+C3RYL0	40	PET2	Metagenome-derived with  no obvious affiliation	pazy	yes	308	ee0092b4288da1c69a59e16f2b702cdf	current	
+P00590	43	FsC	Fusarium solani	secondary	yes	230	d46d1c755303a13d2a19d9393a49d2f7	current	named control; FsC
+A0A075B5G4	44	HiC	Mycothermus thermophilus	pazy	yes	194	e0b91bc8063c1c7e94e918fcfd8cf2bc	current	
+A0A7I8E2Z4	116	PBATHRf	Rhodococcoides fascians	pazy	yes	216	255e2b78ca9f54fe397d3917c1c6cae9	current	
+PAZy138	138	301	Environmental sample	pazy	yes	211	5c84500c673bc80c88548b8bab5b6f49	current	
+A0A3L8BW54	141	403	Ketobacter sp.	pazy	yes	284	8c1251b68a3542249bcb13a579295b5b	current	
+A0A0N0MY27	142	405	Actinobacteria bacterium OK074	pazy	yes	275	4a574ca3404dd23d7f43b897d52f7966	current	
+A0A1E4LW26	143	406	Comamonadaceae bacterium	pazy	yes	305	174ba911d73b1edc801c52651ec17efd	current	
+PAZy144	144	407	Allorhizocola rhizosphaerae	pazy	yes	393	65cee3e055016635a98ffb5607bc7ac7	current	
+A0A3L8BDT3	145	409	Ketobacter sp.	pazy	yes	269	14a5c3e1584a0ee2518f18810a7fed98	current	
+PAZy146	146	412	Ketobacter alkanivorans	pazy	yes	283	ef0ce8fcf0fe89871330b7d41cec0e7b	current	
+E9UPM2	147	503	Nocardioidaceae bacterium	pazy	yes	259	4396d62528f81dd793e1ad9a1339e777	current	
+PAZy148	148	CtPl	Caldimonas taiwanensis	pazy	yes	270	54c79fce7841fd9f7fcb988a58c8a786	current	
+A0A1T4KK94	149	606	Marinactinospora thermotolerans	pazy	yes	263	a9b29f07bd0094fca8a133e9529ecaaa	current	
+A0A0N0NEY5	150	607-Nsp	Actinobacteria bacterium OV320	pazy	yes	310	41ec3fae20c0008c7ca666cd96974233	current	
+A0A1I6NU60	151	611	Saccharopolyspora flava	pazy	yes	261	46e4df7bb41b2ab3d8138860df25a8f0	current	
+PAZy152	152	701	Thermobifida fusca	pazy	yes	262	ca6b3dbe186dbb3d743897179c682c4d	current	
+PAZy154	154	711	Thermobifida cellulosilytica	pazy	yes	261	64afb4dfb438a3c53eb0b5acd62b58fa	current	
+PAZy171	171	PHL-2		pazy	yes	260	925eaa1d8c145880ff409530b973e7fe	current	
+PAZy172	172	PHL-1		pazy	yes	260	00855c73c087597a6c69fa2b114d731e	current	
+PAZy173	173	PHL-3	Compost metagenome	pazy	yes	259	e6c1800b97f5f0184a1dd73540deb95a	current	
+PAZy174	174	PHL-4	Compost metagenome	pazy	yes	257	aaa9786d473a7eb02349e757ab50352c	current	
+PAZy175	175	PHL-5	Compost metagenome	pazy	yes	257	0c75d9f81ae52914a609ec24d4c68ea2	current	
+PAZy176	176	PHL-6	Compost metagenome	pazy	yes	257	f5ac2c525370f659e6c1b4fc71e16ce1	current	
+A0A5P3LVN0	177	Sub1	Streptomyces scabiei	pazy	yes	186	a2dfe48912d34dabd9ec983f2380b945	current	
+A0A1W6L438	178	RgCut-2	Rhizobacter gummiphilus	pazy	yes	279	31e8cee08e99636ef7d35f9f5457bb57	current	
+A0A078MGG8	179	PsCut	Pseudomonas saudimassiliensis	pazy	yes	302	42aa40364f5684f1f255819ab69b7b92	current	
+A0A031MKR8	180	PbauzCut	Halopseudomonas bauzanensis	pazy	yes	302	2cd5f487f5114193eaf1c99806f6ef63	current	
+X0BTD8	182	FoCut5a	Fusarium oxysporum	pazy	yes	230	a0550530145e06d4170e283fb389aa62	current	
+V2XFA5	183	MRCUT1	Moniliophthora roreri	pazy	yes	203	b316862d7118e4358cbe8bf6be6de118	current	
+E8U721	184	PET1	Deinococcus maricopensis	pazy	yes	315	c3b10fec34299e75939e57d3458275fe	current	
+A0A679PDB4	185	SM14est	Streptomyces sp. SM14	pazy	yes	284	e5571e8fd143e90bd5db0ca52ce67226	current	
+A0A1F4JXW8	195	BurPL	Burkholderiales bacterium	pazy	yes	426	604018ae8af9058028c669f8ed8de020	current	
+PAZy196	196	PET40	Amycolatopsis bacterium	pazy	yes	263	d1aa8fa7800d986fee5acab07614bd0d	current	
+Q8RR62	197	PbsA	Acidovorax delafieldii	pazy	yes	304	a9bad1df9172c94be6b225bd32b6bd1d	current	
+A0A1I6BKY1	200	Hfor_PE-H	Halopseudomonas formosensis	pazy	yes	304	de58930843f53b731bc34d03f729488d	current	
+PAZy201	201	PaCut	Aquipseudomonas alcaligenes	pazy	yes	298	6cfa5991a1358a2618da129bb29a2d1c	current	
+A0A1M7II12	215	CaPETase	Cryptosporangium aurantiacum	pazy	yes	299	1361228bf3f1c19ea8214555076414a7	current	
+PAZy226	226	HG-5	Longicatena bacterium	pazy	yes	313	aa1b463709fa62d66034d00d46f2bb52	current	
+PAZy227	227	jmPE13	Pseudomonas sp.	pazy	yes	273	c51ea9e72ca4f046ba7b615cdd6e1bc0	current	
+PAZy228	228	jmPE14	Pseudomonas sp.	pazy	yes	271	4b8f6674246c65fd5e727f3c5653b97c	current	
+PAZy230	230	TaC	Thermocarpiscus australiensis	pazy	yes	228	82b7c2b8fe6536c3c95f6f083c3a4609	current	
+A0A9P9DYB3	231	DmC	Dactylonectria macrodidyma	pazy	yes	238	17e8c9d10a612ebfb245fc18e2eb15e5	current	
+PAZy232	232	RtC	Remersonia thermophila	pazy	yes	231	228bd6d0bd6e93a1b69422e21d51b913	current	
+PAZy236	236	dsPETase01	Aeromicrobium sp.	pazy	yes	287	e8b2c742a4aaae248ea974667fac5dd6	current	
+PAZy237	237	dsPETase05	Gammaproteobacteria bacterium	pazy	yes	301	75bb9ab0210af3940fb95e2939ac10fe	current	
+PAZy238	238	dsPETase06	Pseudomonadota bacterium	pazy	yes	292	bc7a038f9383a1c9351ad53e8f89a243	current	
+PAZy241	241	PpPETase	Pseudomonas paralcaligenes	pazy	yes	298	75b2b72259a73dea11dea49d5062379d	current	
+A0A514JZP5	242	ScPETase	Streptomyces calvus	pazy	yes	300	009e600d3a7df316a22764026a76e2bc	current	
+PAZy243	243	HGMP01		pazy	yes	275	4d4f817cbca0966f4f40247e73036a6e	current	
+PAZy256	256	APET-5	Lentzea guizhouensis	pazy	yes	278	2eb128f102cc13140badbff98397bead	current	
+A0ABS4TKU6	257	KbPETase	Kibdelosporangium banguiense	pazy	yes	254	fbb094dd3b7ab0d0ae269239dad611d5	current	
+PAZy258	258	APET-15	Actinomadura atramentaria	pazy	yes	259	b54864a74306ac2595b71277aba6784c	current	
+PAZy259	259	APET-17	Rhizobacter sp.	pazy	yes	263	2359f92c25a1f864a4aaecd22ac2d261	current	
+A0A3D9SRH8	260	APET-19	Thermomonospora umbrina	pazy	yes	254	3c24c71127138a8dac45afba8af40540	current	
+PAZy261	261	APET-20	Solirubrobacteraceae bacterium	pazy	yes	267	4988d0072931990a396b3d570551a7d2	current	
+PAZy263	263	APET-24	Actinomadura flavalba	pazy	yes	248	1a888c781e8146e2cb4de6e41ef1b0a0	current	
+PAZy264	264	APET-25	Actinophytocola sp.	pazy	yes	256	34c1852818547ac366dcf6bde03ccfd0	current	
+A0A919PNJ3	265	APET-26	Dactylosporangium siamense	pazy	yes	242	592ca7c91c02c1d849ecccb2abd61b04	current	
+A0A2P4EQG9	266	APET-27	Halopseudomonas oceani	pazy	yes	253	992cfc6b64e6310364f8c74e42685c9d	current	
+PAZy267	267	APET-28	Cellvibrionaceae bacterium	pazy	yes	244	1dd270b564b3d69c3f8b6079eb3090a2	current	
+PAZy268	268	APET-29	Gammaproteobacteria bacterium	pazy	yes	276	9eb91b2a266151fb2b7651650516e788	current	
+PAZy269	269	APET-32	Oleibacter sp. HI0075	pazy	yes	263	2798470a64d0e292e604a4ad45e938c2	current	
+A0A1H3QT72	270	Mipa-P	Micromonospora pattaloongensis	pazy	yes	294	fd6fe4eecb575bbb51d49f121a523532	current	
+A0A1H3K3E8	271	1628	Micromonospora pattaloongensis	pazy	yes	463	a07188a7bbb3e92357c73d9654c37734	current	
+PAZy272	272	1611	Micromonospora ureilytica	pazy	yes	465	d5d535a4628f661aac624e4bf67a6739	current	
+PAZy273	273	1625	Plantactinospora sp. CNZ320	pazy	yes	468	871ef0545eb8542ab53b599df2bff175	current	
+PAZy274	274	1603	Micromonospora arborensis	pazy	yes	465	c5df14884c3311c4b6216b9fc6bf19bd	current	
+PAZy275	275	1663	Kibdelosporangium aridum	pazy	yes	289	b6f1885d482dc52936e39d224a8c33d1	current	
+A0A3E0H050	276	Kubu-P	Kutzneria buriramensis	pazy	yes	288	eeae01ba76427bc51c141cb43ccba7fd	current	
+PAZy277	277	1538	Plantactinospora sp. B6F1	pazy	yes	472	0d51bfebc665db66f2d9c28959b141d3	current	
+PAZy278	278	1465	Saccharothrix sp. CB00851	pazy	yes	415	d09446e7bab13e062244cd0babc73a84	current	
+A0A1C4XDC9	279	1621	Micromonospora chokoriensis	pazy	yes	465	ebab773a50031e4f18dfa532f93c9379	current	
+I0L7L7	280	1617	Micromonospora lupini	pazy	yes	465	161e4dc2c4ef1e36fe625c65439a815b	current	
+PAZy281	281	1534	Micromonospora sp. NRRL B-16802	pazy	yes	469	d2d63d5f8721e814ea2a657ecc8fe703	current	
+PAZy282	282	1489	Micromonospora sp. KC723	pazy	yes	447	6bfc5e52adfd5c1d647dbdd440a07380	current	
+PAZy283	283	1521	Micromonospora sp. KC213	pazy	yes	443	77a7b5a521e48effd1710f14533ed6a5	current	
+PAZy284	284	1525	Verrucosispora sp. CNZ293	pazy	yes	444	c38a15e286e531b02f655ce186f4c301	current	
+A0A4R4PH12	285	1468	Kribbella albertanoniae	pazy	yes	444	66ecc46b29b845a7a916ce1874720817	current	
+PAZy286	286	1507	Catellatospora sichuanensis	pazy	yes	275	2510ccd8faea4efb0652cab75394adfa	current	
+PAZy287	287	1491	Saccharothrix sp. NRRL B-16348	pazy	yes	455	5b6bcacc9716a844b6969cbeb5e49ef1	current	
+PAZy288	288	1821	Streptomyces violaceusniger	pazy	yes	378	04eb6f62384740641a457083240d65be	current	
+PAZy289	289	1477	Streptomyces sp. RP5T	pazy	yes	315	d4376d2f4006abaa992a58c321df357d	current	
+PAZy290	290	1482	Saccharothrix saharensis	pazy	yes	413	6e59b2b22d0932610243c38a9455adb5	current	
+PAZy291	291	1522	Catellatospora paridis	pazy	yes	276	783d312623e9a23ce795d29a255d97a8	current	
+A0A9X0I4X4	292	1546	Micromonospora sp. (multispecies)	pazy	yes	448	cb8aae798de32e627b62936dbc407aaf	current	
+PAZy293	293	385	Thermoactinospora rubra	pazy	yes	272	4eb20c9016001fd934311ea5fc36f89f	current	
+A0A5C4QSJ8	294	1642	Micromonospora orduensis	pazy	yes	465	d8c880a8e19c3f44b32d639747b57222	current	
+PAZy295	295	917	Actinomadura	pazy	yes	297	95981aed79b153af6c6d1c44c404d164	current	
+PAZy296	296	1537	Streptomyces sp. CB00455	pazy	yes	425	b413b66095d2f7ce85f02f9748d49cb5	current	
+PAZy297	297	1519	Verrucosispora sp. SN26 14.1	pazy	yes	426	86e8274d483618172b997d8cd41d9088	current	
+A0A0F0GA73	298	1678	Lentzea aerocolonigenes	pazy	yes	424	6f59754c646b6771593cdb66b1cc732b	current	
+PAZy299	299	1496	Streptomyces acidiscabies	pazy	yes	304	e7456e8fab716e570d81b4e7665698f5	current	
+A0A1B2HNS7	300	1169	Lentzea guizhouensis	pazy	yes	276	bd809f78218b2481c1bf1b3a46c74053	current	
+A0A4Q7UDQ3	301	1637	Micromonospora violae	pazy	yes	462	3f5b7ed180255f20639a75548bb8ac56	current	
+PAZy302	302	1463	Dactylosporangium aurantiacum	pazy	yes	265	5a6ca9ba6be2179ba6074343233d0a9b	current	
+PAZy303	303	1545	Micromonospora sediminimaris	pazy	yes	467	3dcbffcfab5a9bf0b1856144dd30e5ef	current	
+PAZy304	304	554	Amycolatopsis kentuckyensis	pazy	yes	309	9584eb11232d43e7df101608e2829102	current	
+A0A316HUR8	305	1573	Lentzea atacamensis	pazy	yes	422	9b203af8e18663d4e3880d49e74753ac	current	
+PAZy306	306	1654	Crossiella equi	pazy	yes	418	0f43f7fe3f0c0042197df2508ee850e3	current	
+PAZy307	307	1555	Streptomyces achromogenes	pazy	yes	348	95d3a22f0e3002d3ebc3f9cc29dfe4d8	current	
+A0A1C4XD55	308	1591	Micromonospora haikouensis	pazy	yes	463	0600d8fd8a62760bde8393fb0fde0e0d	current	
+PAZy309	309	1620	Micromonospora saelicesensis	pazy	yes	461	f246639aef84a3e6be3c89eac9b2dfbf	current	
+A0A0L6CLF9	310	1240	Luteipulveratus halotolerans	pazy	yes	303	3cdb04dfc6e8e2e6816fbe523d088f25	current	
+PAZy311	311	1594	Micromonospora carbonacea	pazy	yes	463	dbb69c16a79774a1a51b4b80a8f1bd63	current	
+PAZy312	312	1457	Amycolatopsis vastitatis	pazy	yes	302	3b8571a2d62a99f31d344cab5662e8e5	current	
+PAZy313	313	247	Steroidobacter cummioxidans	pazy	yes	288	ece8f45d57141ab0f29280d76fc2a9b7	current	
+PAZy314	314	1641	Micromonospora coriariae	pazy	yes	460	688e3468b20f955579952d514c187611	current	
+A0A543A134	315	1309	Nocardioides albertanoniae	pazy	yes	286	9ffafefd549320c21cd92af62f19d6eb	current	
+A0A3N2H5C7	316	414	Amycolatopsis bacterium	pazy	yes	289	f85c8564f510148807a599ea6a5cf433	current	
+A0A1W1ZJY9	317	1506	Lentzea albidocapillata	pazy	yes	436	bd90b02ae5726ceb4ec9f4431ba2ac16	current	
+PAZy318	318	1493	Micromonospora sp. KC606	pazy	yes	454	dcdd75a330b1680da8c69fade4d72aab	current	
+A0A4Q7KGM3	319	1395	Herbihabitans rhizosphaerae	pazy	yes	288	2004149e10ec5a7333662fb9eecbbd21	current	
+PAZy320	320	1478	Streptomyces ipomoeae	pazy	yes	331	cefc6b105a243397b6a039e186c6c27b	current	
+PAZy321	321	1571	Micromonospora inaquosa	pazy	yes	329	fbbad91070ae99aa6eed1595044335d5	current	
+PAZy322	322	169	Microbispora sp. GKU 823	pazy	yes	308	6def7fc8a6f81bb797445e688dbb615f	current	
+PAZy323	323	1638	Actinoplanes subtropicus	pazy	yes	277	84adddad34e99d2a499ea48da9b8e877	current	
+PAZy324	324	1868	Microbispora triticiradicis	pazy	yes	436	4ce5f290ca4d5d58749e55ef4f739ea0	current	
+PAZy325	325	1718	Kutzneria sp. 744	pazy	yes	337	82d420ad8219d9469aeea11873ba7544	current	
+PAZy326	326	401	Micromonospora chalcea	pazy	yes	296	43855fcf31b8ee18bc3c65f3b00f10cb	current	
+PAZy327	327	1392	Streptomyces sp. MA5143a	pazy	yes	287	20f7abda67d907b1e03456185b9a7df8	current	
+A0A420F8B0	328	486	Micromonospora globbae	pazy	yes	300	d0cd1d061b574c3e97321300be9b3c6e	current	
+PAZy329	329	1424	Actinokineospora spheciospongiae	pazy	yes	316	31564b91ecf89c422e16abc249221256	current	
+PAZy330	330	1475	Lentzea kentuckyensis	pazy	yes	375	fb6cb498ca713c8ff665a94eeaeab29f	current	
+PAZy331	331	282	Amycolatopsis arida	pazy	yes	299	9bc4714d8e79f6fcfcad8aca634001ab	current	
+PAZy332	332	1635	Micromonospora sp. HM134	pazy	yes	487	690953c8ee380d8f7a711710318247ac	current	
+PAZy333	333	1228	Actinokineospora iranica	pazy	yes	281	2da35d44369fc57fbab077687acd8caf	current	
+A0A101UPP1	334	1876	Streptomyces dysideae	pazy	yes	423	e7d1a404d6aeb48e1849f68fefcf018f	current	
+A0A2P4UJS9	335	1340	Actinomadura rubteroloni	pazy	yes	298	d887c31f2cd02dc21c2c52c61d02bd31	current	
+PAZy336	336	191	Streptomyces sp. SCA2-2	pazy	yes	316	7a0b4f5fc6faf46b8f8e8de955097dbe	current	
+A0A1H6C9P0	337	PC3	Thermomonospora echinospora	pazy	yes	292	f00445f8b289d0164aff442192f24187	current	
+A0A3R9F716	338	PC4	Amycolatopsis eburnea	pazy	yes	309	fe354046ad936ac3305fe124cc0c4bcc	current	
+A0A1Q9LLU8	339	PC5	Actinokineospora bangkokensis	pazy	yes	307	adfd257d774083524a52123058ec51d1	current	
+A0A147KJY8	340	PC6	Thermobifida cellulosilytica	pazy	yes	300	9a2d32901525985492563aa339b79812	current	
+PAZy341	341	PC8	Pseudomonadales bacterium	pazy	yes	303	9c6726c69068e8abf43de5f7f465e825	current	
+C7QZV3	381	DP003	Jonesia denitrificans	pazy	yes	259	5a6512836ea29ab771cfdfefe8dd06d1	current	
+PAZy382	382	DP006	Actinokineospora alba	pazy	yes	263	707b4a1056d9e4c0c63c7069d4846196	current	
+W7IW76	383	DP007	Actinokineospora spheciospongiae	pazy	yes	266	230edd7c68d8edcec84d53eabdb02ac1	current	
+A0A4Q7L5W5	384	DP008	Herbihabitans rhizosphaerae	pazy	yes	264	7b16607e5be9977938d6038ac1dd7c5e	current	
+A0A6I4MG66	385	DP016	Actinomadura physcomitrii	pazy	yes	280	1c1408702649674aa1c5742fc65fcbfa	current	
+A0ABR7LG92	386	DP017	Actinokineospora xionganensis	pazy	yes	257	345f201ff8d1e3e274fa0befed068849	current	
+PAZy387	387	DP021	Dactylosporangium sp.	pazy	yes	395	5d5a068688da77ff57399d016ec7a637	current	
+PAZy388	388	DP038	Rhizobacter sp.	pazy	yes	266	9bf0f78d8b20386eec1bbf1e0a8195ef	current	
+A0A1W6L7G8	389	DP039	Rhizobacter gummiphilus	pazy	yes	267	c897c831328eb1f4873dd8d1413250f2	current	
+W7J542	390	DP040	Actinokineospora spheciospongiae	pazy	yes	269	15704378d8be72d24d1d7e0cb736fd66	current	
+PAZy391	391	DP043	Actinoplanes sp. DH11	pazy	yes	269	09e58f5e57cb68fac6cff0d6562a2a47	current	
+A0A6I4W9J4	392	DP054	Actinomadura rayongensis	pazy	yes	261	1212a03ba2f4b036a1c2343983dd3223	current	
+PAZy393	393	DP056		pazy	yes	263	82ad083bac9eb6305fcf17a4e8351c35	current	
+PAZy394	394	DP057	Acidimicrobiales bacterium	pazy	yes	287	c668c7d3de32419f72e69a9fac8c02c1	current	
+PAZy395	395	DP059		pazy	yes	392	6d23438286c1161ba0c5517a9eb36828	current	
+PAZy396	396	DP061	Paractinoplanes polyasparticus	pazy	yes	404	892cfb0a9cf2aa38806c0f7b6904fa1e	current	
+PAZy397	397	DP068		pazy	yes	420	75970cca0aca8c2628e21abeff92d2b0	current	
+A0A7X0EU44	398	DP078	Pseudomonas fluvialis	pazy	yes	273	604a7467661f309aee571ee1a3b32e3c	current	
+PAZy399	399	DP080	Thermoleophilaceae bacterium	pazy	yes	259	276e886a482414366ccac7a0d4f550eb	current	
+PAZy400	400	DP081		pazy	yes	425	b3098fdcf4be1ef53a8636f87b4e409c	current	
+A0ABQ3Z6H3	401	DP082	Paractinoplanes durhamensis	pazy	yes	259	aeed8c3ba91fa154ab6b5ac739527475	current	
+PAZy402	402	DP084	Hamadaea sp.	pazy	yes	257	f6b49d102dee98cb0d7ac84f5fc0aa48	current	
+PAZy403	403	DP089	Promicromonospora panici	pazy	yes	257	05ffac9a403c350718aa44cf6838cb7c	current	
+PAZy404	404	DP090	Streptomyces sp. ST2-7A	pazy	yes	268	8f128a4b842dd20ace17b9a042bec4c5	current	
+A0A5N6AZJ9	405	DP092	Microbispora catharanthi	pazy	yes	417	8b5eda3b660f48ed8e0cf729119da83e	current	
+PAZy406	406	ESM006	Saccharothrix sp. S26	pazy	yes	405	551946ddbe6046c13ca1a257eab4aeff	current	
+PAZy407	407	ESM010	Microbispora sp. (multispecies)	pazy	yes	423	9ef6d6d8b955dea01f2449a3d75e76c0	current	
+PAZy408	408	ESM012	Solwaraspora sp. WMMA2059	pazy	yes	401	8040f9a8c134be1d5c12c2eb7a63656a	current	
+A0A941ALA2	409	ESM021	Microbispora oryzae	pazy	yes	398	fe4aebb34e9061b3fa4cb2786b70e750	current	
+PAZy410	410	ESM024	Microbispora triticiradicis	pazy	yes	432	8fede4413e76abb354158b5bb05b5c6e	current	
+PAZy411	411	ESM026	Microbispora sp. ATCC PTA-5024	pazy	yes	416	aac25498e57dfb00ed3f998d027dec28	current	
+A0A6V8KV47	412	ESM033	Phytohabitans rumicis	pazy	yes	380	d4f12571b09e84dba2647810ff586c0f	current	
+PAZy413	413	ESM035	Saccharothrix deserti	pazy	yes	382	5ad88640a0909443935ffde6189148cd	current	
+PAZy414	414	ESM038	Microbispora sp. H10830	pazy	yes	417	788de8956c22b4613079ce26544dcdf2	current	
+PAZy415	415	ESM043	Streptomyces sp. NRRL F-5123	pazy	yes	402	b0a8e9b48fc19dbd1d9345c5fc828e8c	current	
+PAZy416	416	ESM045	Rhizobacter sp.	pazy	yes	256	02f75a95130d2e82f95a52c3c3ce5166	current	
+PAZy417	417	ESM050	Acidimicrobiales bacterium	pazy	yes	244	733c2c9763d7eca9809e1fd7f46990a1	current	
+PAZy418	418	ESM052	Paractinoplanes deccanensis	pazy	yes	417	87d890e381a7d683e581e77330a26d0d	current	
+A0A6V8KDL4	419	ESM058	Phytohabitans houttuyneae	pazy	yes	412	c2b79f0abebfe4dc6d9f623f33f10c1b	current	
+PAZy420	420	ESM059	Micromonospora craterilacus	pazy	yes	409	c8bc1042ff1125ab9e0ec9407540dd9d	current	
+PAZy421	421	ESM060	Paractinoplanes rishiriensis	pazy	yes	381	060b4337df0e619a5112b882a04d576a	current	
+A0ABS0HAQ4	422	ESM061	Plantactinospora alkalitolerans	pazy	yes	293	e29581cfb5c7b884636cacf399536a2b	current	
+A0A561VZY8	423	ESM062	Micromonospora taraxaci	pazy	yes	412	675191dfc68739e49bbe92224e410269	current	
+A0ABQ5R2R9	424	ESM064	Phytohabitans aurantiacus	pazy	yes	374	f28662e663185e96fcb35bf385d01cdb	current	
+PAZy425	425	ESM065	Micromonospora qiuiae	pazy	yes	270	fa39650c565c98f3ecb4a044ca1378d2	current	
+PAZy426	426	ESM069	Micromonospora saelicesensis	pazy	yes	408	de1d1642d2c3124c7bbb56034d89a79d	current	
+PAZy427	427	ESM070	Micromonospora sp. AKA109	pazy	yes	400	d15915c6f7276978d46895da64f6d2d1	current	
+A0A1C5JVZ6	428	ESM080	Micromonospora rifamycinica	pazy	yes	419	90fc02afd9329ba4e19b7248dd4fd834	current	
+PAZy429	429	ESM081	Micromonospora sp. CPCC 205371	pazy	yes	375	54faf5bc264fec90658570714161a771	current	
+PAZy430	430	ESM082	Dactylosporangium vinaceum	pazy	yes	251	17206b8f6868d0e95922b05f702e8318	current	
+PAZy431	431	ESM084	Actinoallomurus spadix	pazy	yes	375	192cd267e49e59f27a34994dcf480cc7	current	
+A0A917UAD8	432	ESM090	Dactylosporangium sucinum	pazy	yes	251	74be8125d4c4cf7b6b3c81829b9d4020	current	
+A0A919PGK4	433	ESM093	Dactylosporangium siamense	pazy	yes	251	850f0131dfb22d1ade350d5c551fb654	current	
+PAZy434	434	ESM096	Pseudomonas subflava	pazy	yes	273	5794398bf67cc8f02733bbe49ee5b5a7	current	
+A0A9W6KVP5	435	ESM097	Dactylosporangium vinaceum subsp. matsuzakiense	pazy	yes	400	9c73b319cd96e0d7b064b5240e017dd4	current	
+PAZy436	436	ESM101	Micromonospora sp. RL09-050-HVF-A	pazy	yes	420	4a0336bc720a4abac3701a6ac9778492	current	
+PAZy437	437	ESM121	Micromonospora sp. D93	pazy	yes	337	83d0a1b5946039d3d9f242317fa6fb04	current	
+PAZy438	438	ESM128	Verrucosispora sp. WMMA2121	pazy	yes	256	6b94d52b0435c23fcf2352a0b7fda352	current	
+PAZy439	439	ESM130	Micromonospora sp. MH99	pazy	yes	416	39a7ac7133a69466be374ea3dab382e9	current	
+PAZy440	440	ESM136	Actinoplanes ianthinogenes	pazy	yes	397	56cfdd56aa75ce0ccb483306ace4905e	current	
+PAZy441	441	ESM139	Amycolatopsis sp. CA-128772	pazy	yes	313	db36fdeb64024c7cfb6039afa13f9865	current	
+PAZy442	442	ESM140	Amycolatopsis sp. WQ 127309	pazy	yes	260	b880c59b972f820c425a72815d419380	current	
+A0A8J3NIL5	443	ESM144	Catellatospora bangladeshensis	pazy	yes	251	2252c92be8d93085884a749b69ed9027	current	
+A0A919NVN0	444	ESM156	Paractinoplanes tereljensis	pazy	yes	262	9839579f8a961b10fa2885f150486b3b	current	
+A0A317D8W8	445	ESM157	Micromonospora acroterricola	pazy	yes	275	dab44b27181e9dfebdb31b8551df5e99	current	
+A0A8J3Q2S4	446	ESM159	Rhizocola hellebori	pazy	yes	257	709b1ef8284047eb5dad351e0fb5c87d	current	
+A0A239PER3	447	ESM160	Asanoa hainanensis	pazy	yes	256	65c8b81cd9654afb64a9e720cf422064	current	
+A0A1H5ATK4	448	ESM167	Amycolatopsis tolypomycina	pazy	yes	260	6c187f4a3bb360a31c9e2b0b102191ae	current	
+PAZy449	449	ESM169	Rhizobacter sp.	pazy	yes	266	96d4ed83c932323134a598e554fe614f	current	
+PAZy450	450	ESM173	Micromonospora sp. CP22	pazy	yes	414	8a1e0dd9f3bc9ffc3fbc366fc7b3475e	current	
+A0A8J3LA20	451	ESM177	Catellatospora methionotrophica	pazy	yes	251	6b36ee7846daf9a5dd8cf184da779535	current	
+A0A1I4Q7B4	452	ESM186	Halopseudomonas yangmingensis	pazy	yes	277	87336c7ec6e0ee245b625cc0709f3684	current	
+PAZy453	453	TEP010	Verrucosispora sioxanthis	pazy	yes	409	1ce1c2d639e6de8f45c381626dab5dd9	current	
+PAZy454	454	TEP014	Thermobifida cellulosilytica	pazy	yes	261	87aa35504c9b3d7a43c12213005621e0	current	
+PAZy455	455	TEP024	Streptomyces sp. A012304	pazy	yes	402	ceab4e67280304288ed18d91bdfbf2c8	current	
+PAZy456	456	TEP037		pazy	yes	259	010991495537828f0796c93512058d2e	current	
+PAZy457	457	TEP041	Crossiella sp. SN42	pazy	yes	266	3195c72d9a6cc23e6a918505eb460744	current	
+PAZy458	458	TEP054	Dactylosporangium aurantiacum	pazy	yes	421	f02a200a7bde26eec9b9473d1e86184e	current	
+PAZy459	459	TEP061	Microbispora rosea subsp. aerata	pazy	yes	256	a219d0ace89ce6af7041b9728f1c8a30	current	
+PAZy460	460	TEP067	Actinomadura sp. K4S16	pazy	yes	279	d02f5b12eac4cea9368aa3bcd659890d	current	
+PAZy461	461	TEP083	Micromonosporaceae bacterium	pazy	yes	291	7c4f3c2c61c18d9e4e47adb2e32a929a	current	
+PAZy462	462	TEP091	Cellulomonas iranensis	pazy	yes	255	28d5d8007b05548a33cb23ddc8297921	current	
+A0ABQ4E7M7	463	TEP092	Plantactinospora endophytica	pazy	yes	414	0d18f30b4edcfc88452a16d17d548865	current	
+A0A243SAH7	464	TEP097	Streptomyces swartbergensis	pazy	yes	402	5dae95b1ae471b5c1227bac36c1ec7a2	current	
+PAZy465	465	TEP101	Actinomadura atramentaria	pazy	yes	272	1a87c35a30c8f1e7850ccdeda75b8c76	current	
+PAZy466	466	TEP102	Streptomyces sp. V2	pazy	yes	402	45945d0ab5d678a18b781e0669cbb055	current	
+PAZy467	467	TEP103	Kutzneria sp. CA-103260	pazy	yes	248	9b298b3c2f83f12ed89a9e72c8094ea9	current	
+A0A5M7BCA1	468	TEP105	Saccharopolyspora hirsuta	pazy	yes	261	47a83e3990a0436b3cf05f20a51a8596	current	
+A0ABS4TWQ7	469	TEP109	Kibdelosporangium banguiense	pazy	yes	261	743cb076400a02360e0d5606258eac74	current	
+PAZy470	470	TEP111	Micromonospora carbonacea	pazy	yes	411	91432115863bc23d05d003cd46c6aab1	current	
+PAZy471	471	TEP114	Actinoallomurus spadix	pazy	yes	377	88841de98bcd5eae5b30baba1632688f	current	
+PAZy472	472	TEP163	Streptomyces sp. TRM70350	pazy	yes	392	e007fda3da0579e8f4e1fb21983417d8	current	
+PAZy473	473	TEP164	Crossiella sp. SN42	pazy	yes	403	7269cc72c4e11c63f64df5c2d937af35	current	
+PAZy474	474	TEP165	Micromonospora sp. HM5-17	pazy	yes	391	ec4e4a83261a41221a4a81ead1dd3aec	current	
+PAZy475	475	TEP168	Micromonospora lutea	pazy	yes	414	c26ce8f78c963b927512520a74fa69c5	current	
+A0ABV8LVF2	476	TEP178	Hamadaea flava	pazy	yes	257	c27324980b1e2554620a4f3024f6c0aa	current	
+PAZy477	477	TEP181	Actinoplanes ianthinogenes	pazy	yes	412	458e8b90a21baf7ebd97803a8ac2c21e	current	
+PAZy478	478	TEP189	Acidimicrobiales bacterium	pazy	yes	242	b58a47b76cafd61a000f8498a34fd166	current	
+PAZy479	479	TEP194	Sphaerisporangium fuscum	pazy	yes	261	26070dcbf81f49c4725ced54380d1b96	current	
+A0A1W2FU08	480	KaPETase	Kibdelosporangium aridum	pazy	yes	286	ec1108b84e036f58c2b72e2c1fcd594e	current	
+PAZy481	481	Sis		pazy	yes	282	2ddc62c97241531aed04530538ae54d8	current	
+PAZy483	483	DIEGO	uncultured bacterium	pazy	yes	293	2a9215b62ae074282dc7ffcda6232192	current	
+PAZy489	489	GuaPA	uncultured Candidatus Bathyarchaeia archaeon	pazy	yes	299	b007b8710e413f8bd4c4e937274b9f60	current	
+PAZy495	495	PET93	Maribacter dokdonensis	pazy	yes	434	0b490a6d93d67b0ebb2d6cd3d80f9d9a	current	
+PAZy496	496	PET94	Arenibacter palladensis	pazy	yes	408	e0d6a495a18daf26ce42662f54bf4783	current	
+PAZy523	523	bbPET0069	Unidentified soil bacterium (bbPET0069 source)	pazy	yes	260	54f70c30d1e7af1551ffbfc8c089400e	current	
+PAZy524	524	HaloPETase1	Pseudomonadales bacterium	pazy	yes	289	950974558f64e648bcd2da65dff82862	current	
+PAZy525	525	HaloPETase2	Halopseudomonas sabulinigri	pazy	yes	289	8f4b44a9468d23ce178e452e91ee0689	current	
+PAZy526	526	HaloPETase3	Halopseudomonas sabulinigri	pazy	yes	290	a90a7d35f48c3c1193e796371add00fc	current	
+PAZy527	527	HaloPETase4	Halopseudomonas sabulinigri	pazy	yes	288	22e49eee91160da30ca972baf02e200d	current	
+PAZy528	528	HaloPETase5	Halopseudomonas sabulinigri	pazy	yes	305	e3ab2d43e5cb3337c6b35883cde8d892	current	
+PAZy529	529	HaloPETase6	Halopseudomonas sabulinigri	pazy	yes	301	9b97ba4d1a01b5a376ba5f54dd5b5b25	current	
+PAZy538	538	R75estA	Stutzerimonas sp. R75	pazy	yes	282	5bdb86ecd2b97c10fc137f99cb9d302d	current	
+A0ABY3Q520	14	EstB	Pseudomonas sp. B10	out_of_scope	no	218			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+D7R6G8	36	BsEstB	Bacillus subtilis	out_of_scope	no	489			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A497NK85	41	PET46	Candidatus Bathyarchaeota archaeon	out_of_scope	no	262			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+P41365	42	CalB	Moesziomyces antarcticus	out_of_scope	no	342			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	120	Cbotu_EstA	Clostridium botulinum	out_of_scope	no	452			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	132	101	Environmental sample	out_of_scope	no	302			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	133	102	Environmental sample	out_of_scope	no	297			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	134	202	Environmental sample	out_of_scope	no	380			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	135	204	Thermofilum sp.	out_of_scope	no	242			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	136	211	Candidatus Bathyarchaeota archaeon	out_of_scope	no	264			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	137	214	Environmental sample	out_of_scope	no	240			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	139	305	Environmental sample	out_of_scope	no	232			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	140	307	Environmental sample	out_of_scope	no	178			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	209	Lip4_120	Caldibacillus thermoamylovorans	out_of_scope	no	417			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A090KQ36	210	Est8_89	Caldibacillus thermoamylovorans	out_of_scope	no	266			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	211	Est11_32	Caldibacillus thermoamylovorans	out_of_scope	no	256			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	212	Est18_23	Caldibacillus thermoamylovorans	out_of_scope	no	491			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A090IVG8	213	Ces19_14	Caldibacillus thermoamylovorans	out_of_scope	no	240			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	214	Ces39_5	Caldibacillus thermoamylovorans	out_of_scope	no	249			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A413UCA3	223	HG-2	Holdemanella biformis	out_of_scope	no	259			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	224	HG-3	Clostridiales bacterium AM23-16LB	out_of_scope	no	270			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A150JTB6	225	HG-4	Heyndrickxia coagulans	out_of_scope	no	254			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	235	LipMRD9	Bacillus safensis	out_of_scope	no	215			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	240	Dkca1	Dietzia kunjamensis	out_of_scope	no	462			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	244	PD3	Brucella anthropi	out_of_scope	no	352			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	262	APET-23	Alphaproteobacteria bacterium	out_of_scope	no	326			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	484	TA21	Thermoleophilum album	out_of_scope	no	352			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	485	TA26	Thermoleophilum album	out_of_scope	no	321			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	486	TA29	Thermoleophilum album	out_of_scope	no	296			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A4P1LYH5	494	E4	Altericroceibacterium indicum	out_of_scope	no	191			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	530	BhEstB	Bacillus halotolerans	out_of_scope	no	486			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+A0A7D9N824	531	LactoPETase	Lactobacillus johnsonii	out_of_scope	no	249			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	532	LipBv	Bacillus sp. MSP13	out_of_scope	no	212			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	533	LipSh1	Staphylococcus hominis	out_of_scope	no	766			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	534	LipSh2	Staphylococcus hominis	out_of_scope	no	755			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	535	LipSh3	Staphylococcus hominis	out_of_scope	no	755			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+Q92KS5	536	SM0281	Sinorhizobium meliloti	out_of_scope	no	280			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein
+	537	NmCut	Neptunicella plasticusilytica	out_of_scope	no	279			no PF12740/PF01083 hit at curated gathering threshold: not a PETase/cutinase-fold protein

@@ -1,0 +1,12 @@
+name	best_fold_ref	best_fold_tm	fold_tm_aln	fold_tm_query	fold_tm_target	fold_pass	mean_plddt	catalytic_plddt	plddt_pass	ser	asp	his	d_ser	d_asp	d_his	gxsxg	motif	hb_ser_his	hb_his_asp	triad_pass	s7_pass	note
+MGYG000518884_01500	1cue-assembly1_A	0.601	0.725	0.601	0.657	True	89.5	96.0	True	SER118			2.48			True	GYSQG			False	False	
+MGYG000519233_01862	1xzi-assembly1_A	0.532	0.732	0.532	0.713	False	82.8	95.9	True	SER149			2.16			True	GYSQG			False	False	
+MGYG000519256_01827	1xze-assembly1_A	0.61	0.745	0.61	0.708	True	87.9	97.0	True	SER119			1.63			True	GYSQG			False	False	
+MGYG000520514_00783	7dzv-assembly1_A	0.691	0.895	0.691	0.851	True	93.6	94.5	True	SER175	ASP225	HIS257	1.24	2.13	1.84	True	GLSMG	3.14	2.93	True	True	
+MGYG000521002_00745	2cut-assembly1_A	0.629	0.818	0.629	0.754	True	91.2	94.6	True	SER127	GLY175		2.9	7.96		True	GYSQG			False	False	
+MGYG000524380_00682	1cui-assembly1_A	0.647	0.819	0.647	0.757	True	88.9	92.0	True	SER120	GLY169		2.93	7.91		True	GYSQG			False	False	
+MGYG000527508_02123	7dzt-assembly2_B	0.711	0.879	0.711	0.854	True	85.8	89.7	True	SER170	ASP217	HIS248	0.89	1.62	1.47	True	GHSMG	2.93	2.85	True	True	
+MGYG000528677_02443	1cub-assembly1_A	0.549	0.826	0.549	0.757	False	86.4	97.3	True	SER172			1.09			True	GFSQG			False	False	
+MGYG000528915_01875	3esb-assembly1_A	0.528	0.758	0.528	0.699	False	86.7	95.8	True	SER133			1.88			True	GFSQG			False	False	
+MGYG000529039_00345	7dzu-assembly1_A	0.704	0.923	0.704	0.877	True	83.1	93.3	True	SER193	ASP241	HIS272	0.6	0.95	0.47	True	GHSMG	2.88	2.64	True	True	
+MGYG000529071_00998	7dzu-assembly1_A	0.631	0.89	0.631	0.83	True	87.3	92.1	True	SER168	ASP225	HIS256	1.82	2.78	2.28	True	GYSMG	3.05	2.81	True	True	

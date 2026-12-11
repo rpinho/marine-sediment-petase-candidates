@@ -1,0 +1,125 @@
+uniprot	enzyme_name	source	tier	uniprot_status
+A0A0K8P6T7	IsPETase	Pseudideonella sakaiensis 201-F6	primary	current
+A0AA82WPD4	PHL7 / PES-H1 (Polyester Hydrolase Leipzig 7)	compost metagenome (Lake Chiemsee)	primary	current
+G9BY57	LCC (leaf-branch compost cutinase)	leaf-branch compost metagenome	primary	current
+P00590	FsC (cutinase)	Fusarium solani	secondary	current
+Q6A0I4	TfCut2	Thermobifida fusca	secondary	current
+W0TJ64	Cut190	Saccharomonospora viridis AHK190	secondary	current
+A0A031MKR8	PsCut	Pseudomonas saudimassiliensis	pazy	current
+A0A075B5G4	HiC	Mycothermus thermophilus	pazy	current
+A0A078MGG8	RgCut-2	Rhizobacter gummiphilus	pazy	current
+A0A090IVG8	Est11_32	Caldibacillus thermoamylovorans	pazy	current
+A0A090KQ36	GlacPETase	Pseudomonas sp.	pazy	current
+A0A0C1F4U8	PET27	Aequorivita sp. CIP111184	pazy	current
+A0A0F0GA73	1537	Streptomyces sp. CB00455	pazy	current
+A0A0G3BI90	PET6	Vibrio gazogenes	pazy	current
+A0A0L6CLF9	Polyethylene terephthalate	Micromonospora haikouensis	pazy	current
+A0A0N0MY27	307	Environmental sample	pazy	deleted_in_current_uniprot
+A0A0N0NEY5	606	Marinactinospora thermotolerans	pazy	deleted_in_current_uniprot
+A0A101UPP1	1635	Micromonospora sp. HM134	pazy	current
+A0A147KJY8	PC5	Actinokineospora bangkokensis	pazy	current
+A0A150JTB6	HG-2	Holdemanella biformis	pazy	deleted_in_current_uniprot
+A0A1B2HNS7	Polyethylene terephthalate	Lentzea aerocolonigenes	pazy	current
+A0A1C4XD55	1654	Crossiella equi	pazy	deleted_in_current_uniprot
+A0A1C4XDC9	1538	Plantactinospora sp. B6F1	pazy	current
+A0A1C5JVZ6	ESM069	Micromonospora saelicesensis	pazy	current
+A0A1E4LW26	406	Comamonadaceae bacterium	pazy	deleted_in_current_uniprot
+A0A1F4JXW8	Lipozyme TL	Thermomyces lanuginosus	pazy	deleted_in_current_uniprot
+A0A1H3K3E8	Polyethylene terephthalate	Micromonospora pattaloongensis	pazy	current
+A0A1H3QT72	APET-29	Gammaproteobacteria bacterium	pazy	current
+A0A1H5ATK4	ESM160	Asanoa hainanensis	pazy	current
+A0A1H6AD45	PpCutA	Ectopseudomonas oleovorans	pazy	deleted_in_current_uniprot
+A0A1H6C9P0	Polyethylene terephthalate	Actinomadura rubteroloni	pazy	current
+A0A1I4Q7B4	Polyethylene terephthalate	Micromonospora sp. CP22	pazy	current
+A0A1I6BKY1	PbsA	Acidovorax delafieldii	pazy	deleted_in_current_uniprot
+A0A1I6NU60	607-Nsp	Actinobacteria bacterium OV320	pazy	current
+A0A1M7II12	Polyethylene terephthalate	Caldibacillus thermoamylovorans	pazy	current
+A0A1Q9LLU8	PC4	Amycolatopsis eburnea	pazy	current
+A0A1T4KK94	Polyethylene terephthalate	Caldimonas taiwanensis	pazy	current
+A0A1W1ZJY9	414	Amycolatopsis bacterium	pazy	current
+A0A1W2FU08	TEP189	Acidimicrobiales bacterium	pazy	current
+A0A1W6L438	Polyethylene terephthalate	Compost metagenome	pazy	current
+A0A1W6L588	Polyethylene terephthalate	Pseudomonas sp. B10	pazy	current
+A0A1W6L7G8	DP021	Dactylosporangium sp.	pazy	current
+A0A1Z2SIQ1	PET5	Oleispira antarctica	pazy	deleted_in_current_uniprot
+A0A239PER3	ESM159	Rhizocola hellebori	pazy	current
+A0A243SAH7	Polyethylene terephthalate	Plantactinospora endophytica	pazy	current
+A0A2H5Z9R5	BhrPETase	bacterium HR29	pazy	deleted_in_current_uniprot
+A0A2P4EQG9	Polyethylene terephthalate	Actinophytocola sp.	pazy	current
+A0A2P4UJS9	Polyethylene terephthalate	Actinokineospora iranica	pazy	current
+A0A316HUR8	1545	Micromonospora sediminimaris	pazy	deleted_in_current_uniprot
+A0A317D8W8	ESM156	Paractinoplanes tereljensis	pazy	current
+A0A3D9SRH8	APET-15	Actinomadura atramentaria	pazy	current
+A0A3E0H050	1603	Micromonospora arborensis	pazy	current
+A0A3L8BDT3	Polyethylene terephthalate	Comamonadaceae bacterium	pazy	deleted_in_current_uniprot
+A0A3L8BW54	305	Environmental sample	pazy	deleted_in_current_uniprot
+A0A3N2H5C7	Polyethylene terephthalate	Micromonospora coriariae	pazy	current
+A0A3R9F716	Polyethylene terephthalate	Streptomyces sp. SCA2-2	pazy	current
+A0A413UCA3	Polyethylene terephthalate	Caldibacillus thermoamylovorans	pazy	deleted_in_current_uniprot
+A0A420F8B0	Polyethylene terephthalate	Micromonospora chalcea	pazy	deleted_in_current_uniprot
+A0A497NK85	PET2	Metagenome-derived with  no obvious affiliation	pazy	deleted_in_current_uniprot
+A0A4P1LYH5	TA29	Thermoleophilum album	pazy	current
+A0A4Q7KGM3	Polyethylene terephthalate	Lentzea albidocapillata	pazy	current
+A0A4Q7L5W5	DP007	Actinokineospora spheciospongiae	pazy	current
+A0A4Q7UDQ3	Polyethylene terephthalate	Streptomyces acidiscabies	pazy	current
+A0A4R4PH12	1521	Micromonospora sp. KC213	pazy	current
+A0A514JZP5	Dkca1	Dietzia kunjamensis	pazy	current
+A0A543A134	247	Steroidobacter cummioxidans	pazy	current
+A0A561VZY8	Polyethylene terephthalate	Plantactinospora alkalitolerans	pazy	current
+A0A5C4QSJ8	Polyethylene terephthalate	Micromonospora sp. (multispecies)	pazy	current
+A0A5M7BCA1	TEP102	Streptomyces sp. V2	pazy	current
+A0A5N6AZJ9	DP089	Promicromonospora panici	pazy	current
+A0A5P3LVN0	PHL-5	Compost metagenome	pazy	deleted_in_current_uniprot
+A0A679PDB4	PET1	Deinococcus maricopensis	pazy	current
+A0A6I4MG66	DP008	Herbihabitans rhizosphaerae	pazy	current
+A0A6I4W9J4	Polyethylene terephthalate	Actinokineospora spheciospongiae	pazy	current
+A0A6V8KDL4	ESM050	Acidimicrobiales bacterium	pazy	current
+A0A6V8KV47	ESM024	Microbispora triticiradicis	pazy	current
+A0A7D9N824	HaloPETase6	Halopseudomonas sabulinigri	pazy	current
+A0A7I8E2Z4	Polybutylene adipate terephthalate	Rhodococcoides fascians	pazy	deleted_in_current_uniprot
+A0A7X0EU44	DP061	Paractinoplanes polyasparticus	pazy	current
+A0A8J3LA20	ESM169	Rhizobacter sp.	pazy	current
+A0A8J3NIL5	ESM139	Amycolatopsis sp. CA-128772	pazy	current
+A0A8J3Q2S4	ESM157	Micromonospora acroterricola	pazy	current
+A0A917UAD8	ESM082	Dactylosporangium vinaceum	pazy	current
+A0A919NVN0	Polyethylene terephthalate	Amycolatopsis sp. WQ 127309	pazy	current
+A0A919PGK4	ESM093	Dactylosporangium siamense	pazy	current
+A0A919PNJ3	Polyethylene terephthalate	Actinomadura flavalba	pazy	current
+A0A941ALA2	ESM010	Microbispora sp. (multispecies)	pazy	current
+A0A9P9DYB3	Polybutylene adipate terephthalate	Pseudomonas sp.	pazy	current
+A0A9W6KVP5	Polyethylene terephthalate	Pseudomonas subflava	pazy	current
+A0A9X0I4X4	1482	Saccharothrix saharensis	pazy	current
+A0ABQ3Z6H3	DP080	Thermoleophilaceae bacterium	pazy	current
+A0ABQ4E7M7	TEP083	Micromonosporaceae bacterium	pazy	current
+A0ABQ5R2R9	ESM062	Micromonospora taraxaci	pazy	current
+A0ABR7LG92	DP016	Actinomadura physcomitrii	pazy	current
+A0ABS0HAQ4	ESM059	Micromonospora craterilacus	pazy	current
+A0ABS4TKU6	Polyethylene terephthalate	Brucella anthropi	pazy	current
+A0ABS4TWQ7	Polyethylene terephthalate	Kutzneria sp. CA-103260	pazy	current
+A0ABV8LVF2	TEP165	Micromonospora sp. HM5-17	pazy	current
+A0ABY3Q520	MG8	Pseudomonas sp.	pazy	current
+A4Y035	PE-H	Halopseudomonas aestusnigri	pazy	current
+C3RYL0	PET30	Kaistella jeonii	pazy	deleted_in_current_uniprot
+C7QZV3	PC8	Pseudomonadales bacterium	pazy	current
+D1A2H1	Tcur_1278	Thermomonospora curvata	pazy	current
+D1A9G5	Tcur_1278	Thermomonospora curvata	pazy	current
+D4Q9N1	Thh_Est	Thermobifida halotolerans	pazy	current
+D7R6G8	BsEstB	Bacillus subtilis	pazy	deleted_in_current_uniprot
+E5BBQ2	Polyethylene terephthalate	Thermobifida fusca	pazy	deleted_in_current_uniprot
+E8U721	MRCUT1	Moniliophthora roreri	pazy	current
+E9KJL1	Polybutylene adipate terephthalate	Marinobacter sp.	pazy	current
+E9UPM2	Polyethylene terephthalate	Ketobacter sp.	pazy	deleted_in_current_uniprot
+F7IX06	Tha_Cut1	Thermobifida alba	pazy	current
+H6WX58	Tcur0390	Thermomonospora curvata	pazy	deleted_in_current_uniprot
+I0L7L7	Polyethylene terephthalate	Micromonospora chokoriensis	pazy	current
+P19833	PmC	Ectopseudomonas mendocina	pazy	current
+P41365	PET46	Candidatus Bathyarchaeota archaeon	pazy	current
+Q47RJ7	Thf42_Cut1	Thermobifida fusca	pazy	current
+Q6A0I3	BTA-2	Thermobifida fusca	pazy	deleted_in_current_uniprot
+Q8RR62	PET40	Amycolatopsis bacterium	pazy	current
+Q92KS5	Polyethylene terephthalate	Staphylococcus hominis	pazy	current
+R4YKL9	PET5	Oleispira antarctica	pazy	current
+V2XFA5	FoCut5a	Fusarium oxysporum	pazy	current
+W7IW76	DP007	Actinokineospora spheciospongiae	pazy	current
+W7J542	Polyethylene terephthalate	Rhizobacter gummiphilus	pazy	current
+X0BTD8	PbauzCut	Halopseudomonas bauzanensis	pazy	deleted_in_current_uniprot
