@@ -14,6 +14,10 @@ abstract: >-
   author's direction and re-derived by a blind clean-room referee. Not
   peer-reviewed.
 type: dataset
+doi: "10.5281/zenodo.25108262"
+repository-code: "https://github.com/rpinho/marine-sediment-petase-candidates"
+date-released: "2026-12-11"
+version: "1.0.0"
 authors:
   - family-names: Pinho
     given-names: Ricardo
@@ -27,3 +31,10 @@ keywords:
   - marine sediment
   - enzyme discovery
   - protein structure prediction
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25108262"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.25108261"
+    description: "All versions (concept DOI)"

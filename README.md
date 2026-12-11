@@ -1,5 +1,8 @@
 # Candidate polyester hydrolases in marine sediment metagenomes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108262.svg)](https://doi.org/10.5281/zenodo.25108262)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Four candidate PETase/cutinase-family hydrolases found in MGnify's marine-sediment
 protein catalogue, by a filter stack that was frozen and committed before any data was
 downloaded.
@@ -152,6 +155,17 @@ interesting single target is **MGYG000520514_00783**: the most novel against Uni
 archaeal, and the only one of the four that recurs across 8 distinct MAGs rather than
 sitting in a single assembly. Sequences are in
 [`results/candidates_frozen.faa`](results/candidates_frozen.faa).
+
+## Citing this
+
+Pinho, R. (2026). *Candidate polyester hydrolases in marine sediment metagenomes: four
+pre-registered PETase/cutinase-family candidates from 6.5 million MGnify proteins.*
+Zenodo. https://doi.org/10.5281/zenodo.25108262
+
+Version DOI: [10.5281/zenodo.25108262](https://doi.org/10.5281/zenodo.25108262) ·
+all-versions DOI: [10.5281/zenodo.25108261](https://doi.org/10.5281/zenodo.25108261).
+Machine-readable metadata in [CITATION.cff](CITATION.cff). Please also cite PAZy and
+MGnify, which the novelty claim and the data depend on.
 
 ## Licence
 
