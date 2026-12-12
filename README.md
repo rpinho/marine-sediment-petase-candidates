@@ -30,14 +30,15 @@ Stated here rather than at the bottom, because the counts invite more than they 
 - **The artefact screen has now been measured against known chimeras, and it is weak.**
   It removed **zero** candidates across both biomes. A positive-control panel of
   deliberately constructed chimeras (`results/CHIMERA_CONTROL.md`) puts its sensitivity at
-  **58% on unrelated-partner fusions and 67% on same-superfamily fusions**, with
+  **58% on unrelated-partner fusions and 67% on same-superfamily fusions** for the
+  published panel draw (58–83% and 67–92% over four random panel draws), with
   specificity as low as **54%** on the latter — it false-positives on 46% of *intact*
   same-superfamily proteins. Two deterministic defects are located in that write-up: family
   disagreement between halves is enough to flag on its own when it should not be, and a
   half aligned below the coverage threshold falls through both flags so nothing fires at
   all. So "artefact-screened" here means screened by an unreliable test, and the screen
-  passing everything is consistent with a test that would have missed a third of real
-  chimeras anyway. Both panels measure an *upper bound*: synthetic fusions are the easy
+  passing everything is consistent with a test that would have missed roughly one real
+  chimera in four (8–42% across panel draws) anyway. Both panels measure an *upper bound*: synthetic fusions are the easy
   case. **The screen is deliberately not repaired retroactively** — changing the
   instrument after seeing which candidates it passed is the post-hoc change refused
   elsewhere in this project; the repair is pre-registered for the next run.
@@ -203,10 +204,14 @@ draft and was wrong. Criteria in [`CRITERIA_FROZEN.md`](CRITERIA_FROZEN.md) §8.
 | novelty (§6) | full UniRef90, 125.7M clusters | nearest-neighbour identity for every candidate |
 | fold + triad (§7) | experimental reference structures; both frozen and amended checkers ship | 4/11 and 9/23 pass |
 | ORF completeness (§8) | per-gene GFF + contig index | stop codon called, off contig edge |
-| **chimera (§8)** | **known-chimera positive control** | **58–67% sensitivity, 54–88% specificity — unreliable** |
+| **chimera (§8)** | **known-chimera positive control** | **58–92% sensitivity over four panel draws (58–67% published), 50–88% specificity — unreliable** |
 | pathogen watchlist (§8) | fires on 28 and 42 representatives in the two biomes | active, not inert |
 
 The chimera row is the weak one and is stated as such rather than buried.
+
+## Seed sensitivity
+
+A self-audit of our releases for random numbers reported as data ([agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit)) found one random step in this repo: the shuffle that picks which real Swiss-Prot proteins `scripts/build_chimera_controls.py` fuses into the synthetic chimera panel. The candidates and the decoy panel (1,332 real Swiss-Prot entries) involve no random step. Rebuilding the panel with seeds 101, 202 and 303 gives sensitivity 75/75%, 67/75% and 83/92% (easy/hard) against the published 58/67%, which was the worst of the four draws, and hard-panel specificity 50–62%. The screen is still unreliable; the figures above now give the range (2026-12-12).
 
 ## Reproducing this
 

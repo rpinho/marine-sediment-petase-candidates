@@ -29,6 +29,8 @@ Two panels, because the referee's own point was that real assembly chimeras usua
 | easy | **7 / 12 = 58%** | 14 / 16 = 88% |
 | hard | **8 / 12 = 67%** | **13 / 24 = 54%** |
 
+These are for the panel built with the default seed (20261211). Rebuilt with seeds 101, 202 and 303 the same screen gives easy 75%, 67%, 83% and hard 75%, 75%, 92% sensitivity, with easy specificity 88% and hard 50–62% (self-audit, 2026-12-12). The published draw was the least favourable of the four; the conclusion below does not change.
+
 So the screen misses roughly a third to two fifths of deliberately constructed chimeras,
 and on same-superfamily intact proteins it **false-positives on 46% of them**. A screen
 with 54% specificity on the realistic panel is close to uninformative there.
