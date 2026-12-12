@@ -61,7 +61,7 @@ Under the amended, family-matched triad test the counts are 8 and 7. Both are re
   What this adds is a family-confirmed, novelty-quantified, fold- and triad-verified,
   safety-screened shortlist with the evidence attached.
 - **Not experimental structures.** ESMFold predictions, and the four headline ones were
-  folded at bf16 with zero recycles because fp32 did not fit in the machine's 52 GB.
+  folded at bf16 with zero recycles because fp32 did not fit in the machine's 48 GB.
   Catalytic-region pLDDT is 89.7–94.5, which is the model's own confidence, not a check.
 - **Not a permissive-bar escape.** TM ≥ 0.60 is permissive for the α/β-hydrolase
   superfamily, which shares this fold widely. The four sit at 0.63–0.71.
