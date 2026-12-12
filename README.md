@@ -1,21 +1,43 @@
-# Candidate polyester hydrolases in marine sediment metagenomes
+# Candidate polyester hydrolases in marine sediment and soil metagenomes
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108262.svg)](https://doi.org/10.5281/zenodo.25108262)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108261.svg)](https://doi.org/10.5281/zenodo.25108261)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Four candidate PETase/cutinase-family hydrolases found in MGnify's marine-sediment
-protein catalogue, by a filter stack that was frozen and committed before any data was
-downloaded.
+Candidate PETase/cutinase-family hydrolases found in MGnify protein catalogues by a
+filter stack frozen and committed before any data was downloaded. **Two biomes:** marine
+sediment (v1, 4 candidates) and soil (v2, 9 candidates from 7 genomes).
+
+*(The repository name says marine sediment because that is where it started. The soil run
+was added in v2 under the same frozen criteria.)*
 
 **These are candidates. No protein here was expressed, purified or assayed, and no
-plastic was degraded.** The claim is that four sequences have the family assignment, a
+plastic was degraded.** The claim is that these sequences have the family assignment, a
 predicted PETase-like fold, a complete Ser–Asp–His catalytic triad at a solved enzyme's
 own positions, and no known relative above the frozen identity ceilings. Whether any of
 them hydrolyses PET is untested.
 
-Not peer-reviewed. A blind clean-room referee ran four rounds against this bundle; that
-is not peer review. Its reports are in [`referee/`](referee/), including the findings it
-raised and what changed in response.
+Not peer-reviewed. A blind clean-room referee ran four rounds against the marine-sediment
+result and one against soil; that is not peer review. Reports are in
+[`referee/`](referee/), with the findings raised and what changed in response.
+
+## Read this before the candidate tables: what this evidence cannot do
+
+Stated here rather than at the bottom, because the counts invite more than they support.
+
+- **Every soil candidate is single-assembly.** All nine come from one MAG each. The
+  marine-sediment lead candidate recurred across **8 distinct MAGs**, and that was its
+  strongest evidence. Nothing in the soil set has any cross-assembly replication.
+- **There is no known-chimera positive control for the artefact screen.** The screen has
+  now been run on two biomes and has removed **zero** candidates both times. That is weak
+  evidence that it is lenient, not strong evidence that the candidates are clean. Until a
+  chimera the screen is known to catch is passed through it, its sensitivity is unmeasured.
+- **Nine soil proteins are seven observations.** Two same-genome paralog pairs are in
+  there (`MGYG000503029_01446`/`_01448` are adjacent genes; `MGYG000500980_03909`/`_05441`
+  are on two contigs of one MAG). Any count stated as nine must also state seven genomes.
+
+Together those three mean the artefact-freeness of the soil set rests on one unvalidated
+screen with no replication backstop. "Candidates" is the only framing this supports, and
+the comparison below is not a ranking of biomes by productivity.
 
 ## Controls first
 
@@ -32,7 +54,27 @@ with the panel as it then stood, and the native hit count was identical at 64
 circular — the profiles were built from these families — and that is spelled out in
 VALIDATION.md rather than left for a reader to notice.
 
-## The four candidates
+## The two runs side by side
+
+| | marine sediment v1.0 | soil v1.0 |
+|---|---|---|
+| genomes in catalogue | 6,158 | 19,472 |
+| proteins searched | 6,544,069 | **16,987,725** |
+| residues | 1,861,159,640 | 4,598,581,040 |
+| §4 profile pass | 64 | 145 |
+| §6 novelty pass | 11 | 23 |
+| §8 safety drops | 28 | 42 |
+| §7 frozen (fold + triad) | 4 | **9** |
+| §7 amended | 8 | 14 |
+| **candidates as frozen** | **4 proteins / 4 genomes** | **9 proteins / 7 genomes** |
+| cross-assembly replication | lead candidate in 8 MAGs | **none** |
+| candidate novelty vs UniRef90 | 0.342–0.450 (median 0.387) | 0.403–0.492 (median 0.439) |
+
+Soil returns more candidates and weaker ones. Full detail and the registered predictions
+are in [`results/RESULT_soil.md`](results/RESULT_soil.md); the marine-sediment result is
+in [`results/RESULT.md`](results/RESULT.md).
+
+## The four marine-sediment candidates
 
 Criteria exactly as frozen. Searched: **6,544,069** proteins / 1,861,159,640 residues.
 
@@ -47,6 +89,56 @@ Full funnel: 64 pass the profile stage → 11 survive novelty, safety and artefa
 → 4 pass the fold and triad test as frozen (**3** under a stricter contig-edge reading).
 Under the amended, family-matched triad test the counts are 8 and 7. Both are reported;
 [`results/RESULT.md`](results/RESULT.md) has the full table and every near miss.
+
+## The nine soil candidates
+
+Criteria exactly as frozen (Amendment 7, registered before the data was touched).
+Searched: **16,987,725** proteins / 4,598,581,040 residues. **Nine proteins, seven
+genomes.**
+
+| rep_id | id vs UniProt | id vs UniRef90 | id vs PAZy | fold TM | triad | MAG compl./contam. | phylum | genus |
+|---|---|---|---|---|---|---|---|---|
+| MGYG000504190_01457 | 0.424 | 0.422 | 0.353 | **0.777** | S149/D202/H231 | **64.42** / 1.61 | Actinomycetota | DATATO01 |
+| MGYG000503029_01446 | 0.469 | 0.474 | 0.376 | 0.746 | S159/D205/H234 | 100.0 / 1.81 | Actinomycetota | *Pseudonocardia* |
+| MGYG000504203_01191 | 0.493 | 0.492 | 0.282 | 0.730 | S139/D192/H226 | 95.60 / 3.02 | Verrucomicrobiota | Palsa-1400 |
+| MGYG000503029_01448 | 0.471 | 0.475 | 0.340 | 0.721 | S166/D213/H242 | 100.0 / 1.81 | Actinomycetota | *Pseudonocardia* |
+| MGYG000500980_03909 | 0.448 | 0.409 | 0.361 | 0.704 | S196/D241/H272 | 97.29 / 3.43 | Bdellovibrionota_B | *Oligoflexus* |
+| MGYG000506820_05108 | 0.394 | 0.479 | 0.394 | 0.700 | S215/D262/H294 | 98.75 / 1.49 | Myxococcota | DASWDH01 |
+| MGYG000500980_05441 | 0.423 | 0.423 | 0.339 | 0.693 | S194/D239/H270 | 97.29 / 3.43 | Bdellovibrionota_B | *Oligoflexus* |
+| MGYG000506817_03119 | 0.385 | 0.403 | 0.387 | 0.635 | S241/D288/H320 | **76.97** / 4.67 | Myxococcota | DATDJP01 |
+| MGYG000505026_02776 | 0.419 | 0.439 | 0.369 | 0.622 | S170/D221/H251 | 92.25 / 3.82 | Chloroflexota | CALDSL01 |
+
+Specific to the soil set, beyond the ceiling stated at the top:
+
+- **`MGYG000504203_01191` is the weakest candidate twice over.** Its UniRef90 identity of
+  0.492 clears the 0.50 ceiling by 0.008, and it is the one candidate with no GFF, so its
+  stop codon is `unknown` and its ORF completeness is **unverified rather than
+  confirmed**. It is also the one not tested for the contig edge.
+- **Two candidates sit on incomplete MAGs** — 64.42% and 76.97%, the first being the best
+  fold match in the whole study at TM 0.777. §8 as frozen sets no genome-completeness
+  floor; it froze *ORF* completeness only. No floor is applied here, because choosing one
+  after seeing which candidates it would remove is a post-hoc instrument change.
+  **Reported both ways: a ≥80% floor would leave 7 proteins from 5 genomes.**
+- **Two sit on very short contigs** — a 374-aa gene on a 3,339 bp contig, and another on
+  7,204 bp. Both genes are complete and off the contig edge, but that is thin context.
+- **`MGYG000500980_03909` is already annotated** by MGnify as
+  `Poly(ethylene terephthalate) hydrolase`, as one marine candidate was. Separately,
+  `MGYG000504190_01457`'s nearest UniRef90 relative is annotated a PET hydrolase while
+  MGnify calls that gene hypothetical.
+- **The strict ORF/chimera figure was wrong in the first pass and the referee caught it.**
+  Only GFFs had been fetched, not the `.fna.fai` index files, so contig lengths were 0 and
+  the downstream contig-edge test could not fire — "strict 9/9" asserted a filter that had
+  not run. The index files were fetched and the screen re-run; the uncorrected table is
+  kept as [`evidence/soil/orf_chimera_NO_CONTIG_LENGTHS.tsv`](evidence/soil/orf_chimera_NO_CONTIG_LENGTHS.tsv).
+  The verdict did not change, but it was not evidence until it was re-run.
+- **Five of the nine come from genomes with GTDB placeholder genera.** That is evidence
+  that unnamed lineages are the ordinary state of MAG catalogues, not a discovery.
+
+The soil controls were **not** re-run: the panel is a property of the profiles and panels,
+and neither changed, with E-values pinned by `-Z 1000000`. But §2 as frozen ties each
+run's validity to spiked-in recovery inside the real search database, and that spike test
+was only ever run in the 6.5M marine catalogue — not in soil's 16.9M one. Recorded as a
+deviation from §2's literal wording.
 
 ## What this is not
 
@@ -109,6 +201,12 @@ Absolute paths in logs and in the referee submissions were rewritten to `.` or
 `<workdir>` before release, so paths in those files are not what the commands actually
 printed.
 
+Two files are deliberately not in this bundle: the project's internal planning notes,
+and the soil referee's full submission text, which embeds those notes verbatim. The soil
+referee's **report** is included ([`referee/soil_round1.md`](referee/soil_round1.md)), as
+is the prompt it was given and the script that assembled the bundle, so what it was asked
+and what it concluded are both public; the concatenated input is not.
+
 The decoy panel ships as accession lists (`refs/decoys_accessions.txt`,
 `refs/decoys_PRE_AMEND1D_accessions.txt`) rather than FASTA: UniProt bulk sequence is
 fetched from UniProt rather than mirrored here. Each list carries the SHA-256 of the
@@ -158,12 +256,13 @@ sitting in a single assembly. Sequences are in
 
 ## Citing this
 
-Pinho, R. (2026). *Candidate polyester hydrolases in marine sediment metagenomes: four
-pre-registered PETase/cutinase-family candidates from 6.5 million MGnify proteins.*
-Zenodo. https://doi.org/10.5281/zenodo.25108262
+Pinho, R. (2026). *Candidate polyester hydrolases in marine sediment and soil
+metagenomes.* Zenodo. https://doi.org/10.5281/zenodo.25108261
 
-Version DOI: [10.5281/zenodo.25108262](https://doi.org/10.5281/zenodo.25108262) ·
-all-versions DOI: [10.5281/zenodo.25108261](https://doi.org/10.5281/zenodo.25108261).
+Cite the **all-versions DOI** [10.5281/zenodo.25108261](https://doi.org/10.5281/zenodo.25108261)
+unless you need a specific version. v1 (marine sediment only) is
+[10.5281/zenodo.25108262](https://doi.org/10.5281/zenodo.25108262); the v2 DOI, adding
+soil, is on the Zenodo record.
 Machine-readable metadata in [CITATION.cff](CITATION.cff). Please also cite PAZy and
 MGnify, which the novelty claim and the data depend on.
 

@@ -4,7 +4,7 @@
 # Records URL, timestamp, size and SHA-256 in data/PROVENANCE.tsv.
 set -u
 B=https://ftp.ebi.ac.uk/pub/databases/metagenomics/mgnify_genomes
-ROOT=.
+ROOT=/Volumes/Scratch/home/dev/open-science/bio_dark_matter_petase_1211
 P=$ROOT/data/PROVENANCE.tsv
 [ -f "$P" ] || printf 'biome\tcatalogue_version\tfile\turl\tretrieved_utc\tbytes\tsha256\n' > "$P"
 

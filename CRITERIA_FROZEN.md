@@ -750,3 +750,40 @@ made from it.
 
 **6.7 No new referee round.** Per the orchestrator's instruction, a further round was to
 be run only if this changed the headline count. It does not. The round-4 stop stands.
+
+---
+
+## Amendment 7 — FREEZE addendum for the soil v1.0 run (2026-12-11, before the data was touched)
+
+This is **not a change to any criterion.** It records, before the run, that the criteria
+in §0–§8 are being applied unchanged to a second catalogue, so that the soil result
+cannot later be presented as if its thresholds had been chosen with its numbers in view.
+
+**7.1 What changes:** the input catalogue only. MGnify **Soil v1.0**, 19,472 genomes
+(3.2× the genome count of marine sediment). Already downloaded; hashed in PROVENANCE.tsv
+on ingest, same as before.
+
+**7.2 What does not change:** every threshold, every control panel, every screen, and the
+referee procedure. §4 profile cutoffs, §6 identity ceilings (including UniRef90 now that
+it is local), §7 fold/triad tests in both the frozen and the amended form, and §8 safety
+and artefact screens are used exactly as they stand. The search instrument
+(`refs/pazy_petfold.hmm`, built from 276 sequences) is **not** rebuilt, for the same
+reason given in Amendment 5.2: changing the instrument after seeing results is worse than
+a known bookkeeping asymmetry.
+
+**7.3 Predictions registered before the run.** Stated now so they can be wrong:
+1. The control panel must recover as before (276/278, 0/1,332 decoys). If it does not,
+   something is broken in the run, not in soil.
+2. Soil should yield **more** §4 profile hits than marine sediment (64), roughly in
+   proportion to catalogue size, because PF12740/PF01083 are widespread.
+3. Soil candidates should be **less** novel on average than the marine-sediment ones:
+   soil is far better sampled, and the cutinase literature is dominated by soil
+   actinomycetes and fungi. A plausible outcome is **zero** candidates clearing §6's
+   identity ceilings. Zero remains a publishable result (§1).
+4. The §8 watchlist should drop **more** representatives than in marine sediment, since
+   *Mycobacterium*, *Nocardia* and *Streptomyces* are soil genera. Those drops are not
+   findings about soil; they are the screen working.
+
+**7.4 Stop conditions** are the frozen ones, unchanged: controls fail; the referee
+returns a FATAL point; or a candidate looks pathogen- or toxin-adjacent, in which case it
+is dropped and never published.

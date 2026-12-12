@@ -1,0 +1,146 @@
+rep_id	genome	lineage	completeness	contamination	genome_type	country	study_accession	mgnify_cluster_members	distinct_genomes
+MGYG000495023_00037	MGYG000495023	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__IMCC26256;f__DASPTH01;g__;s__	96.25	0.39	MAG	Denmark	ERP143702	1	1
+MGYG000493950_03129	MGYG000493950	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Catenulisporaceae;g__Actinocrinis;s__Actinocrinis sp035605935	95.33	1.08	MAG	Denmark	ERP143702	1	1
+MGYG000494527_03698	MGYG000494527	d__Bacteria;p__Chloroflexota;c__Chloroflexia;o__Chloroflexales;f__Herpetosiphonaceae;g__Herpetosiphon;s__	99.75	1.54	MAG	Denmark	ERP143702	1	1
+MGYG000507720_02863	MGYG000507720	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Cellvibrionaceae;g__Cellvibrio;s__Cellvibrio sp035490715	99.91	0.46	MAG	Israel	SRP447552	1	1
+MGYG000499538_00250	MGYG000499538	d__Bacteria;p__Bacillota;c__UBA4882;o__UBA8346;f__UBA8346;g__DATCLA01;s__	88.19	3.01	MAG	US	SRP447552	1	1
+MGYG000502651_03536	MGYG000502651	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp036490025	92.94	0.9	MAG	US	SRP447552	1	1
+MGYG000505289_00592	MGYG000505289	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035649695	68.31	0.69	MAG	China	SRP447552	1	1
+MGYG000504880_02233	MGYG000504880	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__DATCLS01 sp036563805	87.71	0.77	MAG	Germany	SRP447552	1	1
+MGYG000498622_00911	MGYG000498622	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__RAAP-2;g__Bog-473;s__	88.99	4.42	MAG	Denmark	ERP143702	1	1
+MGYG000501165_01349	MGYG000501165	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035721065	79.03	4.06	MAG	China	SRP447552	1	1
+MGYG000506817_05750	MGYG000506817	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DATDJP01;s__DATDJP01 sp035318565	76.97	4.67	MAG	US	SRP447552	1	1
+MGYG000511480_00217	MGYG000511480	d__Bacteria;p__Chloroflexota;c__Dormibacteria;o__Dormibacterales;f__Dormibacteraceae;g__CF-161;s__	64.2	1.11	MAG	US	SRP385305	1	1
+MGYG000501463_00760	MGYG000501463	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp036273805	67.95	1.61	MAG	China	SRP447552	1	1
+MGYG000499538_01110	MGYG000499538	d__Bacteria;p__Bacillota;c__UBA4882;o__UBA8346;f__UBA8346;g__DATCLA01;s__	88.19	3.01	MAG	US	SRP447552	1	1
+MGYG000501853_01840	MGYG000501853	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Lentzea;s__Lentzea sp036380075	93.64	1.43	MAG	China	SRP447552	1	1
+MGYG000496273_00670	MGYG000496273	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	66.05	3.11	MAG	Denmark	ERP143702	1	1
+MGYG000505302_03901	MGYG000505302	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Kineosporiaceae;g__DATDMG01;s__DATDMG01 sp036518955	97.6	4.05	MAG	China	SRP447552	1	1
+MGYG000492793_02360	MGYG000492793	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__RAAP-2;g__Bog-756;s__	80.14	1.91	MAG	Denmark	ERP143702	1	1
+MGYG000502377_01352	MGYG000502377	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Flavobacterium;s__Flavobacterium sp036399795	99.98	0.18	MAG	US	SRP447552	1	1
+MGYG000496584_01031	MGYG000496584	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	94.09	2.94	MAG	Denmark	ERP143702	1	1
+MGYG000503029_01448	MGYG000503029	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Pseudonocardia;s__Pseudonocardia sp036500625	100.0	1.81	MAG	Australia	SRP447552	1	1
+MGYG000497574_02953	MGYG000497574	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__CAJCJE01;s__	97.14	2.49	MAG	Denmark	ERP143702	1	1
+MGYG000491118_05489	MGYG000491118	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium vaccae	73.41	0.26	MAG	Denmark	ERP143702	1	1
+MGYG000502889_00333	MGYG000502889	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DASXTK01;s__DASXTK01 sp036505485	92.71	1.96	MAG	US	SRP447552	1	1
+MGYG000504881_02641	MGYG000504881	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DASXTK01;s__DASXTK01 sp036563745	73.1	2.02	MAG	Germany	SRP447552	1	1
+MGYG000511006_00776	MGYG000511006	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Rhodococcus_F;s__Rhodococcus_F baikonurensis	100.0	0.03	Isolate	Chile	PRJNA291433	1	1
+MGYG000503181_02184	MGYG000503181	d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Hyphomonadaceae;g__UBA7672;s__UBA7672 sp035995285	100.0	4.64	MAG	US	SRP447552	1	1
+MGYG000504567_04236	MGYG000504567	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__Labilithrix;s__	73.35	3.55	MAG	United Kingdom	SRP447552	1	1
+MGYG000497574_04476	MGYG000497574	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__CAJCJE01;s__	97.14	2.49	MAG	Denmark	ERP143702	1	1
+MGYG000501178_01677	MGYG000501178	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__DATMJT01;s__	80.67	3.46	MAG	China	SRP447552	1	1
+MGYG000503029_01976	MGYG000503029	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Pseudonocardia;s__Pseudonocardia sp036500625	100.0	1.81	MAG	Australia	SRP447552	1	1
+MGYG000491421_05062	MGYG000491421	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Rhodococcus_F;s__Rhodococcus_F qingshengii	79.53	0.21	MAG	Denmark	ERP143702	1	1
+MGYG000498753_04701	MGYG000498753	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Micromonospora;s__Micromonospora echinospora_A	65.69	1.57	MAG	Denmark	ERP143702	1	1
+MGYG000491710_03836	MGYG000491710	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__Palsa-1150;s__	82.12	1.69	MAG	Denmark	ERP143702	1	1
+MGYG000499973_00813	MGYG000499973	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Pseudonocardia;s__Pseudonocardia sp035645455	84.48	3.84	MAG	US	SRP447552	1	1
+MGYG000508480_00865	MGYG000508480	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__DATLDH01;g__DATLDH01;s__DATLDH01 sp035526015	76.11	3.31	MAG	China	SRP447552	1	1
+MGYG000492840_04697	MGYG000492840	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__DATEJJ01;s__	90.52	0.42	MAG	Denmark	ERP143702	1	1
+MGYG000505026_02776	MGYG000505026	d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Anaerolineaceae;g__CALDSL01;s__CALDSL01 sp036567625	92.25	3.82	MAG	China	SRP447552	1	1
+MGYG000504880_03044	MGYG000504880	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__DATCLS01 sp036563805	87.71	0.77	MAG	Germany	SRP447552	1	1
+MGYG000492125_05215	MGYG000492125	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	76.87	3.37	MAG	Denmark	ERP143702	1	1
+MGYG000502100_00053	MGYG000502100	d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Sphingomonadales;f__Sphingomonadaceae;g__Allosphingosinicella;s__Allosphingosinicella sp036386845	89.24	2.78	MAG	US	SRP447552	1	1
+MGYG000502976_04333	MGYG000502976	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__DATEPR01;s__DATEPR01 sp036502345	92.08	3.58	MAG	US	SRP447552	1	1
+MGYG000498754_02053	MGYG000498754	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Steroidobacterales;f__Steroidobacteraceae;g__CADEEJ01;s__	98.42	4.74	MAG	Denmark	ERP143702	1	1
+MGYG000504203_01191	MGYG000504203	d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__Palsa-1400;g__Palsa-1400;s__Palsa-1400 sp036268455	95.6	3.02	MAG	US	SRP447552	1	1
+MGYG000506574_02165	MGYG000506574	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__ZC4RG19 sp035304465	60.51	0.28	MAG	US	SRP447552	1	1
+MGYG000507584_02894	MGYG000507584	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Oleiphilaceae;g__Marinobacter;s__Marinobacter sp035497695	95.32	2.26	MAG	US	SRP447552	1	1
+MGYG000504190_01457	MGYG000504190	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__QHCE01;g__DATATO01;s__DATATO01 sp036268755	64.42	1.61	MAG	US	SRP447552	1	1
+MGYG000494293_03379	MGYG000494293	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	99.48	0.0	MAG	Denmark	ERP143702	1	1
+MGYG000501501_02007	MGYG000501501	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Aquabacterium;s__Aquabacterium sp036279655	92.12	3.0	MAG	China	SRP447552	1	1
+MGYG000507017_01929	MGYG000507017	d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__JAFMJV01;s__JAFMJV01 sp035464455	81.29	4.42	MAG	China	SRP447552	1	1
+MGYG000491205_02541	MGYG000491205	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium diernhoferi	74.13	1.9	MAG	Denmark	ERP143702	1	1
+MGYG000500287_06966	MGYG000500287	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035649695	92.22	2.61	MAG	US	SRP447552	1	1
+MGYG000509435_01280	MGYG000509435	d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__Solirubrobacteraceae;g__Palsa-744;s__Palsa-744 sp035602785	88.65	3.88	MAG	Canada	SRP447552	1	1
+MGYG000503223_01871	MGYG000503223	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JAUTXP01;g__DASYMT01;s__DASYMT01 sp036008925	87.4	1.56	MAG	US	SRP447552	1	1
+MGYG000508890_07514	MGYG000508890	d__Bacteria;p__Myxococcota;c__Polyangia;o__Haliangiales;f__Haliangiaceae;g__JABFXX01;s__JABFXX01 sp035558535	91.85	2.57	MAG	US	SRP447552	1	1
+MGYG000502107_01504	MGYG000502107	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__DASVVF01;s__DASVVF01 sp036386695	79.71	4.08	MAG	US	SRP447552	1	1
+MGYG000508499_02907	MGYG000508499	d__Bacteria;p__Gemmatimonadota;c__Gemmatimonadetes;o__Longimicrobiales;f__UBA6960;g__UBA2982;s__	89.09	4.57	MAG	China	SRP447552	1	1
+MGYG000492389_02303	MGYG000492389	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__DASUBV01;s__	62.89	0.82	MAG	Denmark	ERP143702	1	1
+MGYG000497047_00145	MGYG000497047	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Iamiaceae;g__;s__	78.04	0.55	MAG	Denmark	ERP143702	1	1
+MGYG000509536_07425	MGYG000509536	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces rubiginosohelvolus	100.0	1.06	Isolate	US	PRJNA401484	1	1
+MGYG000499341_01816	MGYG000499341	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	72.02	0.52	MAG	Denmark	ERP143702	1	1
+MGYG000509543_06543	MGYG000509543	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces anulatus	100.0	0.79	Isolate	US	PRJNA401484	1	1
+MGYG000503636_00117	MGYG000503636	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__DASVLX01;s__DASVLX01 sp035552275	96.98	1.07	MAG	US	SRP447552	1	1
+MGYG000508565_01236	MGYG000508565	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Ketobacteraceae;g__Ch67;s__Ch67 sp035539495	89.71	2.76	MAG	US	SRP447552	1	1
+MGYG000506878_00332	MGYG000506878	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DASXTK01;s__DASXTK01 sp035316325	96.78	1.65	MAG	US	SRP447552	1	1
+MGYG000491568_04892	MGYG000491568	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	96.39	1.86	MAG	Denmark	ERP143702	1	1
+MGYG000503097_01158	MGYG000503097	d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__Solirubrobacteraceae;g__Palsa-744;s__Palsa-744 sp036498265	97.65	0.55	MAG	Australia	SRP447552	1	1
+MGYG000509037_02228	MGYG000509037	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035569455	79.59	3.25	MAG	US	SRP447552	1	1
+MGYG000505587_02861	MGYG000505587	d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__70-9;g__VAYN01;s__VAYN01 sp035281725	90.15	4.53	MAG	South Africa	SRP447552	1	1
+MGYG000506820_05108	MGYG000506820	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DASWDH01;s__DASWDH01 sp035318465	98.75	1.49	MAG	US	SRP447552	1	1
+MGYG000503636_01669	MGYG000503636	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__DASVLX01;s__DASVLX01 sp035552275	96.98	1.07	MAG	US	SRP447552	1	1
+MGYG000491833_04464	MGYG000491833	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Sporichthyales;f__Sporichthyaceae;g__Sporichthya;s__	79.64	0.87	MAG	Denmark	ERP143702	1	1
+MGYG000499343_07966	MGYG000499343	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	99.98	2.81	MAG	Denmark	ERP143702	1	1
+MGYG000496054_04635	MGYG000496054	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	80.06	2.28	MAG	Denmark	ERP143702	1	1
+MGYG000494533_02347	MGYG000494533	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__RAAP-2;g__Bog-473;s__	93.12	1.06	MAG	Denmark	ERP143702	1	1
+MGYG000504881_03476	MGYG000504881	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DASXTK01;s__DASXTK01 sp036563745	73.1	2.02	MAG	Germany	SRP447552	1	1
+MGYG000507054_02431	MGYG000507054	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__SZUA-442;s__SZUA-442 sp035461905	88.28	1.97	MAG	China	SRP447552	1	1
+MGYG000498157_03461	MGYG000498157	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Trebonia;s__Trebonia sp035571275	93.32	3.85	MAG	Denmark	ERP143702	1	1
+MGYG000509182_00826	MGYG000509182	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Actinoplanes;s__Actinoplanes sp035562875	100.0	2.67	MAG	China	SRP447552	1	1
+MGYG000503961_01444	MGYG000503961	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Thermomonospora;s__Thermomonospora sp036258615	73.85	1.93	MAG	US	SRP447552	1	1
+MGYG000495757_03893	MGYG000495757	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Dermatophilaceae;g__Lapillicoccus;s__	92.09	0.75	MAG	Denmark	ERP143702	1	1
+MGYG000508533_03090	MGYG000508533	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__CADCTF01;g__DASVEG01;s__DASVEG01 sp035540495	100.0	1.89	MAG	US	SRP447552	1	1
+MGYG000496947_00948	MGYG000496947	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	93.53	3.41	MAG	Denmark	ERP143702	1	1
+MGYG000501542_02189	MGYG000501542	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__	75.87	2.45	MAG	China	SRP447552	1	1
+MGYG000499055_03562	MGYG000499055	d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__DSTF01;f__JACRBR01;g__DASQHL01;s__	90.52	4.14	MAG	Denmark	ERP143702	1	1
+MGYG000500980_05441	MGYG000500980	d__Bacteria;p__Bdellovibrionota_B;c__Oligoflexia;o__Oligoflexales;f__Oligoflexaceae;g__Oligoflexus;s__Oligoflexus sp035712445	97.29	3.43	MAG	China	SRP447552	1	1
+MGYG000511408_01269	MGYG000511408	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	83.51	2.89	MAG	US	SRP385305	1	1
+MGYG000504880_02410	MGYG000504880	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__DATCLS01 sp036563805	87.71	0.77	MAG	Germany	SRP447552	1	1
+MGYG000506198_02419	MGYG000506198	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__ZC4RG19 sp035263165	82.87	3.79	MAG	Panama	SRP447552	1	1
+MGYG000506198_02484	MGYG000506198	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__ZC4RG19 sp035263165	82.87	3.79	MAG	Panama	SRP447552	1	1
+MGYG000500462_01512	MGYG000500462	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas_E;s__Pseudomonas_E sp038069885	59.91	0.85	MAG	US	SRP447552	1	1
+MGYG000500497_00346	MGYG000500497	d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__JAFMJV01;s__JAFMJV01 sp041299865	76.36	2.54	MAG	Norway	SRP447552	1	1
+MGYG000507552_04638	MGYG000507552	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035515675	99.83	4.9	MAG	US	SRP447552	1	1
+MGYG000501500_01067	MGYG000501500	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Aquabacterium;s__Aquabacterium sp036279675	94.23	3.33	MAG	China	SRP447552	1	1
+MGYG000492485_06547	MGYG000492485	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__Ilumatobacteraceae;g__Desertimonas;s__	82.66	3.74	MAG	Denmark	ERP143702	1	1
+MGYG000500980_03909	MGYG000500980	d__Bacteria;p__Bdellovibrionota_B;c__Oligoflexia;o__Oligoflexales;f__Oligoflexaceae;g__Oligoflexus;s__Oligoflexus sp035712445	97.29	3.43	MAG	China	SRP447552	1	1
+MGYG000496038_04787	MGYG000496038	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	94.62	0.18	MAG	Denmark	ERP143702	1	1
+MGYG000492124_01506	MGYG000492124	d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__Solirubrobacteraceae;g__DATLGB01;s__	95.01	3.4	MAG	Denmark	ERP143702	1	1
+MGYG000510924_00923	MGYG000510924	d__Bacteria;p__Bacillota;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Paenibacillus;s__Paenibacillus sp002573715	99.45	2.75	Isolate	Chile	PRJNA291433	1	1
+MGYG000491205_06155	MGYG000491205	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium diernhoferi	74.13	1.9	MAG	Denmark	ERP143702	1	1
+MGYG000500066_02768	MGYG000500066	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__CALAED01;s__CALAED01 sp937891035	94.78	2.37	MAG	not provided	SRP447552	1	1
+MGYG000506817_01093	MGYG000506817	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DATDJP01;s__DATDJP01 sp035318565	76.97	4.67	MAG	US	SRP447552	1	1
+MGYG000498602_05958	MGYG000498602	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__	99.86	1.81	MAG	Denmark	ERP143702	1	1
+MGYG000501477_00995	MGYG000501477	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp036273375	99.98	2.65	MAG	China	SRP447552	1	1
+MGYG000496261_00820	MGYG000496261	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__	90.72	3.38	MAG	Denmark	ERP143702	1	1
+MGYG000493917_02934	MGYG000493917	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	84.29	2.96	MAG	Denmark	ERP143702	1	1
+MGYG000501501_01548	MGYG000501501	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Aquabacterium;s__Aquabacterium sp036279655	92.12	3.0	MAG	China	SRP447552	1	1
+MGYG000496850_00353	MGYG000496850	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp036519055	99.98	2.18	MAG	Denmark	ERP143702	1	1
+MGYG000504880_01232	MGYG000504880	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__DATCLS01 sp036563805	87.71	0.77	MAG	Germany	SRP447552	1	1
+MGYG000504196_01856	MGYG000504196	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__DATATV01;s__DATATV01 sp036268615	92.16	3.06	MAG	US	SRP447552	1	1
+MGYG000510816_01924	MGYG000510816	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Pseudomonadaceae;g__Pseudomonas_E;s__Pseudomonas_E sp014851565	100.0	0.53	Isolate	US	SRP388920	1	1
+MGYG000511568_03138	MGYG000511568	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__	73.93	4.1	MAG	US	SRP385305	1	1
+MGYG000492644_03664	MGYG000492644	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__UBA8139;g__;s__	86.28	0.87	MAG	Denmark	ERP143702	1	1
+MGYG000506314_01096	MGYG000506314	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035314905	92.55	2.38	MAG	Canada	SRP447552	1	1
+MGYG000501719_00081	MGYG000501719	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Allorhizocola;s__Allorhizocola sp036377915	71.29	2.35	MAG	China	SRP447552	1	1
+MGYG000500597_03692	MGYG000500597	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__ZC4RG19 sp035697515	91.86	2.01	MAG	China	SRP447552	1	1
+MGYG000500989_00967	MGYG000500989	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__DASYTH01;s__DASYTH01 sp035712165	89.72	2.33	MAG	China	SRP447552	1	1
+MGYG000507811_04737	MGYG000507811	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035505695	99.99	1.26	MAG	US	SRP447552	1	1
+MGYG000494508_04702	MGYG000494508	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces albidus	99.88	0.0	MAG	Denmark	ERP143702	1	1
+MGYG000494443_00829	MGYG000494443	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	65.52	0.43	MAG	Denmark	ERP143702	1	1
+MGYG000501271_00314	MGYG000501271	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-39;g__SCGC-AG-212-J23;s__SCGC-AG-212-J23 sp035251315	79.69	1.54	MAG	China	SRP447552	1	1
+MGYG000508565_01197	MGYG000508565	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Ketobacteraceae;g__Ch67;s__Ch67 sp035539495	89.71	2.76	MAG	US	SRP447552	1	1
+MGYG000493808_02940	MGYG000493808	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__S36-B12;f__S36-B12;g__UBA10649;s__	86.44	0.14	MAG	Denmark	ERP143702	1	1
+MGYG000500287_00232	MGYG000500287	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium sp035649695	92.22	2.61	MAG	US	SRP447552	1	1
+MGYG000500559_01082	MGYG000500559	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Actinoplanes;s__Actinoplanes sp035685405	89.82	3.73	MAG	China	SRP447552	1	1
+MGYG000509006_01350	MGYG000509006	d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__Pedosphaeraceae;g__DATMLG01;s__DATMLG01 sp035570675	86.09	3.1	MAG	US	SRP447552	1	1
+MGYG000506817_03119	MGYG000506817	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DATDJP01;s__DATDJP01 sp035318565	76.97	4.67	MAG	US	SRP447552	1	1
+MGYG000506817_04474	MGYG000506817	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DATDJP01;s__DATDJP01 sp035318565	76.97	4.67	MAG	US	SRP447552	1	1
+MGYG000494067_02736	MGYG000494067	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__ZC4RG19;s__	73.08	0.29	MAG	Denmark	ERP143702	1	1
+MGYG000506588_01396	MGYG000506588	d__Bacteria;p__Chloroflexota;c__Chloroflexia;o__Thermomicrobiales;f__CFX8;g__JAUIIK01;s__JAUIIK01 sp035304105	83.58	3.18	MAG	US	SRP447552	1	1
+MGYG000495716_00596	MGYG000495716	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Propionibacteriales;f__Nocardioidaceae;g__Aeromicrobium;s__	98.96	2.51	MAG	Denmark	ERP143702	1	1
+MGYG000501991_03927	MGYG000501991	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Duganella;s__Duganella sp017833525	100.0	4.36	MAG	China	SRP447552	1	1
+MGYG000499832_03600	MGYG000499832	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__DASQDS01;s__DASQDS01 sp035634075	87.92	2.07	MAG	China	SRP447552	1	1
+MGYG000495141_01158	MGYG000495141	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	100.0	0.79	MAG	Denmark	ERP143702	1	1
+MGYG000503029_01446	MGYG000503029	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Pseudonocardia;s__Pseudonocardia sp036500625	100.0	1.81	MAG	Australia	SRP447552	1	1
+MGYG000494053_03910	MGYG000494053	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	99.99	0.84	MAG	Denmark	ERP143702	1	1
+MGYG000504881_00688	MGYG000504881	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DASXTK01;s__DASXTK01 sp036563745	73.1	2.02	MAG	Germany	SRP447552	1	1
+MGYG000506622_00398	MGYG000506622	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium parakoreense	70.12	1.46	MAG	US	SRP447552	1	1
+MGYG000491205_00601	MGYG000491205	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__Mycobacterium diernhoferi	74.13	1.9	MAG	Denmark	ERP143702	1	1
+MGYG000504880_01743	MGYG000504880	d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__JACDCH01;g__DATCLS01;s__DATCLS01 sp036563805	87.71	0.77	MAG	Germany	SRP447552	1	1
+MGYG000506817_03282	MGYG000506817	d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__DATDJP01;s__DATDJP01 sp035318565	76.97	4.67	MAG	US	SRP447552	1	1
+MGYG000509323_00625	MGYG000509323	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Chersky-822;s__Chersky-822 sp035553055	94.02	1.68	MAG	US	SRP447552	1	1
+MGYG000498845_00498	MGYG000498845	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__	97.29	1.65	MAG	Denmark	ERP143702	1	1
+MGYG000492988_01745	MGYG000492988	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__Glycomyces;s__	81.92	1.05	MAG	Denmark	ERP143702	1	1
+MGYG000492180_02322	MGYG000492180	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Pseudonocardiaceae;g__Pseudonocardia;s__	98.21	4.78	MAG	Denmark	ERP143702	1	1
