@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this candidate set, please cite it as below, and cite PAZy and MGnify for the data the novelty claim is measured against."
-title: "Candidate polyester hydrolases in marine sediment metagenomes"
+title: "Candidate polyester hydrolases in marine sediment and soil metagenomes"
 abstract: >-
   Four candidate PETase/cutinase-family hydrolases identified in MGnify's
-  marine-sediment protein catalogue (6,544,069 proteins) by criteria frozen
+  marine-sediment (6,544,069 proteins) and soil (16,987,725 proteins)
+  protein catalogues by criteria frozen
   and committed before any data was downloaded: Pfam family assignment at
   curated gathering thresholds, a predicted PETase-like fold, a complete
   Ser-Asp-His catalytic triad at a solved enzyme's own positions, and
@@ -14,10 +15,10 @@ abstract: >-
   author's direction and re-derived by a blind clean-room referee. Not
   peer-reviewed.
 type: dataset
-doi: "10.5281/zenodo.25108262"
+doi: "10.5281/zenodo.25108261"
 repository-code: "https://github.com/rpinho/marine-sediment-petase-candidates"
 date-released: "2026-12-11"
-version: "1.0.0"
+version: "2.0.0"
 authors:
   - family-names: Pinho
     given-names: Ricardo
@@ -29,12 +30,16 @@ keywords:
   - polyester hydrolase
   - metagenomics
   - marine sediment
+  - soil
   - enzyme discovery
   - protein structure prediction
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25111987"
+    description: "This version (v2, marine sediment + soil)"
+  - type: doi
     value: "10.5281/zenodo.25108262"
-    description: "This version"
+    description: "v1 (marine sediment only)"
   - type: doi
     value: "10.5281/zenodo.25108261"
     description: "All versions (concept DOI)"
