@@ -1,0 +1,37 @@
+name	expected	construction	parent_family	parent_unrelated	length	join_at
+NEG_intact_family_PAZy307	negative	intact target-family enzyme	PAZy307		348	
+NEG_intact_family_PAZy152	negative	intact target-family enzyme	PAZy152		262	
+NEG_intact_family_A0A1W1ZJY9	negative	intact target-family enzyme	A0A1W1ZJY9		436	
+NEG_intact_family_PAZy388	negative	intact target-family enzyme	PAZy388		266	
+NEG_intact_family_PAZy312	negative	intact target-family enzyme	PAZy312		302	
+NEG_intact_family_PAZy325	negative	intact target-family enzyme	PAZy325		337	
+NEG_intact_family_A0A0L6CLF9	negative	intact target-family enzyme	A0A0L6CLF9		303	
+NEG_intact_family_A0ABQ4E7M7	negative	intact target-family enzyme	A0ABQ4E7M7		414	
+NEG_intact_family_PAZy394	negative	intact target-family enzyme	PAZy394		287	
+NEG_intact_family_PAZy261	negative	intact target-family enzyme	PAZy261		267	
+NEG_intact_family_PAZy526	negative	intact target-family enzyme	PAZy526		290	
+NEG_intact_family_PAZy320	negative	intact target-family enzyme	PAZy320		331	
+NEG_intact_unrelated_sp|D9N4H3|LIP5_MALFU	negative	intact unrelated protein	sp|D9N4H3|LIP5_MALFU		382	
+NEG_intact_unrelated_sp|Q5BKQ4|LIPR1_MOUSE	negative	intact unrelated protein	sp|Q5BKQ4|LIPR1_MOUSE		473	
+NEG_intact_unrelated_sp|A0A109QYD3|RMS3_PEA	negative	intact unrelated protein	sp|A0A109QYD3|RMS3_PEA		267	
+NEG_intact_unrelated_sp|A0A1E5RIW9|EAT2_HANUV	negative	intact unrelated protein	sp|A0A1E5RIW9|EAT2_HANUV		348	
+NEG_intact_unrelated_sp|P97535|PLA1A_RAT	negative	intact unrelated protein	sp|P97535|PLA1A_RAT		456	
+NEG_intact_unrelated_sp|O95870|ABHGA_HUMAN	negative	intact unrelated protein	sp|O95870|ABHGA_HUMAN		558	
+NEG_intact_unrelated_sp|P22088|LIP_BURCE	negative	intact unrelated protein	sp|P22088|LIP_BURCE		364	
+NEG_intact_unrelated_sp|T2FKR1|AES1_THETO	negative	intact unrelated protein	sp|T2FKR1|AES1_THETO		302	
+NEG_intact_unrelated_sp|P09758|TACD2_HUMAN	negative	intact unrelated protein	sp|P09758|TACD2_HUMAN		323	
+NEG_intact_unrelated_sp|Q5HJ48|LIP2_STAAC	negative	intact unrelated protein	sp|Q5HJ48|LIP2_STAAC		690	
+NEG_intact_unrelated_sp|A0A0B5LB55|MPAH2_PENBR	negative	intact unrelated protein	sp|A0A0B5LB55|MPAH2_PENBR		433	
+NEG_intact_unrelated_sp|P16301|LCAT_MOUSE	negative	intact unrelated protein	sp|P16301|LCAT_MOUSE		438	
+POS_chimera_PAZy307__sp|D9N4H3|LIP5_MALFU__f30	positive	N-term 30% of PAZy307 + C-term of sp|D9N4H3|LIP5_MALFU	PAZy307	sp|D9N4H3|LIP5_MALFU	372	104
+POS_chimera_PAZy152__sp|Q5BKQ4|LIPR1_MOUSE__f50	positive	N-term 50% of PAZy152 + C-term of sp|Q5BKQ4|LIPR1_MOUSE	PAZy152	sp|Q5BKQ4|LIPR1_MOUSE	368	131
+POS_chimera_A0A1W1ZJY9__sp|A0A109QYD3|RMS3_PEA__f70	positive	N-term 70% of A0A1W1ZJY9 + C-term of sp|A0A109QYD3|RMS3_PEA	A0A1W1ZJY9	sp|A0A109QYD3|RMS3_PEA	386	305
+POS_chimera_PAZy388__sp|A0A1E5RIW9|EAT2_HANUV__f30	positive	N-term 30% of PAZy388 + C-term of sp|A0A1E5RIW9|EAT2_HANUV	PAZy388	sp|A0A1E5RIW9|EAT2_HANUV	323	79
+POS_chimera_PAZy312__sp|P97535|PLA1A_RAT__f50	positive	N-term 50% of PAZy312 + C-term of sp|P97535|PLA1A_RAT	PAZy312	sp|P97535|PLA1A_RAT	379	151
+POS_chimera_PAZy325__sp|O95870|ABHGA_HUMAN__f70	positive	N-term 70% of PAZy325 + C-term of sp|O95870|ABHGA_HUMAN	PAZy325	sp|O95870|ABHGA_HUMAN	403	235
+POS_chimera_A0A0L6CLF9__sp|P22088|LIP_BURCE__f30	positive	N-term 30% of A0A0L6CLF9 + C-term of sp|P22088|LIP_BURCE	A0A0L6CLF9	sp|P22088|LIP_BURCE	345	90
+POS_chimera_A0ABQ4E7M7__sp|T2FKR1|AES1_THETO__f50	positive	N-term 50% of A0ABQ4E7M7 + C-term of sp|T2FKR1|AES1_THETO	A0ABQ4E7M7	sp|T2FKR1|AES1_THETO	358	207
+POS_chimera_PAZy394__sp|P09758|TACD2_HUMAN__f70	positive	N-term 70% of PAZy394 + C-term of sp|P09758|TACD2_HUMAN	PAZy394	sp|P09758|TACD2_HUMAN	297	200
+POS_chimera_PAZy261__sp|Q5HJ48|LIP2_STAAC__f30	positive	N-term 30% of PAZy261 + C-term of sp|Q5HJ48|LIP2_STAAC	PAZy261	sp|Q5HJ48|LIP2_STAAC	563	80
+POS_chimera_PAZy526__sp|A0A0B5LB55|MPAH2_PENBR__f50	positive	N-term 50% of PAZy526 + C-term of sp|A0A0B5LB55|MPAH2_PENBR	PAZy526	sp|A0A0B5LB55|MPAH2_PENBR	362	145
+POS_chimera_PAZy320__sp|P16301|LCAT_MOUSE__f70	positive	N-term 70% of PAZy320 + C-term of sp|P16301|LCAT_MOUSE	PAZy320	sp|P16301|LCAT_MOUSE	363	231

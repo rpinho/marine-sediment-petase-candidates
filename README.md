@@ -27,10 +27,22 @@ Stated here rather than at the bottom, because the counts invite more than they 
 - **Every soil candidate is single-assembly.** All nine come from one MAG each. The
   marine-sediment lead candidate recurred across **8 distinct MAGs**, and that was its
   strongest evidence. Nothing in the soil set has any cross-assembly replication.
-- **There is no known-chimera positive control for the artefact screen.** The screen has
-  now been run on two biomes and has removed **zero** candidates both times. That is weak
-  evidence that it is lenient, not strong evidence that the candidates are clean. Until a
-  chimera the screen is known to catch is passed through it, its sensitivity is unmeasured.
+- **The artefact screen has now been measured against known chimeras, and it is weak.**
+  It removed **zero** candidates across both biomes. A positive-control panel of
+  deliberately constructed chimeras (`results/CHIMERA_CONTROL.md`) puts its sensitivity at
+  **58% on unrelated-partner fusions and 67% on same-superfamily fusions**, with
+  specificity as low as **54%** on the latter — it false-positives on 46% of *intact*
+  same-superfamily proteins. Two deterministic defects are located in that write-up: family
+  disagreement between halves is enough to flag on its own when it should not be, and a
+  half aligned below the coverage threshold falls through both flags so nothing fires at
+  all. So "artefact-screened" here means screened by an unreliable test, and the screen
+  passing everything is consistent with a test that would have missed a third of real
+  chimeras anyway. Both panels measure an *upper bound*: synthetic fusions are the easy
+  case. **The screen is deliberately not repaired retroactively** — changing the
+  instrument after seeing which candidates it passed is the post-hoc change refused
+  elsewhere in this project; the repair is pre-registered for the next run.
+  What does *not* depend on this test: the eight soil candidates with GFFs have a called
+  stop codon and sit off the contig edge, which is independent evidence against truncation.
 - **Nine soil proteins are seven observations.** Two same-genome paralog pairs are in
   there (`MGYG000503029_01446`/`_01448` are adjacent genes; `MGYG000500980_03909`/`_05441`
   are on two contigs of one MAG). Any count stated as nine must also state seven genomes.
@@ -182,6 +194,19 @@ with meaningful similarity to a hazard reference set; 28 representatives were dr
 the watchlist and 0 on hazard similarity. All 28 also failed the novelty ceiling, so the
 safety screen cost no candidates — stated because the opposite was claimed in an earlier
 draft and was wrong. Criteria in [`CRITERIA_FROZEN.md`](CRITERIA_FROZEN.md) §8.
+
+## The screens, and how far to trust them
+
+| screen | validated how | measured performance |
+|---|---|---|
+| profile / family assignment (§4) | 278-enzyme control panel + 1,332 decoys + blind spike into the real catalogue | 276/278 recovered, 0/1,332 decoys |
+| novelty (§6) | full UniRef90, 125.7M clusters | nearest-neighbour identity for every candidate |
+| fold + triad (§7) | experimental reference structures; both frozen and amended checkers ship | 4/11 and 9/23 pass |
+| ORF completeness (§8) | per-gene GFF + contig index | stop codon called, off contig edge |
+| **chimera (§8)** | **known-chimera positive control** | **58–67% sensitivity, 54–88% specificity — unreliable** |
+| pathogen watchlist (§8) | fires on 28 and 42 representatives in the two biomes | active, not inert |
+
+The chimera row is the weak one and is stated as such rather than buried.
 
 ## Reproducing this
 

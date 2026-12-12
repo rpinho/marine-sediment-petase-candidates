@@ -1,0 +1,29 @@
+name	expected	construction	parent_family	parent_unrelated	length	join_at
+NEG_intact_family_PAZy307	negative	intact target-family enzyme	PAZy307		348	
+NEG_intact_family_PAZy152	negative	intact target-family enzyme	PAZy152		262	
+NEG_intact_family_A0A1W1ZJY9	negative	intact target-family enzyme	A0A1W1ZJY9		436	
+NEG_intact_family_PAZy388	negative	intact target-family enzyme	PAZy388		266	
+NEG_intact_family_PAZy312	negative	intact target-family enzyme	PAZy312		302	
+NEG_intact_family_PAZy325	negative	intact target-family enzyme	PAZy325		337	
+NEG_intact_family_A0A0L6CLF9	negative	intact target-family enzyme	A0A0L6CLF9		303	
+NEG_intact_family_A0ABQ4E7M7	negative	intact target-family enzyme	A0ABQ4E7M7		414	
+NEG_intact_family_PAZy394	negative	intact target-family enzyme	PAZy394		287	
+NEG_intact_family_PAZy261	negative	intact target-family enzyme	PAZy261		267	
+NEG_intact_family_PAZy526	negative	intact target-family enzyme	PAZy526		290	
+NEG_intact_family_PAZy320	negative	intact target-family enzyme	PAZy320		331	
+NEG_intact_unrelated_sp|P22643|DHLA_XANAU	negative	intact unrelated protein	sp|P22643|DHLA_XANAU		310	
+NEG_intact_unrelated_sp|P22303|ACES_HUMAN	negative	intact unrelated protein	sp|P22303|ACES_HUMAN		614	
+NEG_intact_unrelated_sp|P00766|CTRA_BOVIN	negative	intact unrelated protein	sp|P00766|CTRA_BOVIN		245	
+NEG_intact_unrelated_sp|P00772|CELA1_PIG	negative	intact unrelated protein	sp|P00772|CELA1_PIG		266	
+POS_chimera_PAZy307__sp|P22643|DHLA_XANAU__f30	positive	N-term 30% of PAZy307 + C-term of sp|P22643|DHLA_XANAU	PAZy307	sp|P22643|DHLA_XANAU	321	104
+POS_chimera_PAZy152__sp|P22303|ACES_HUMAN__f50	positive	N-term 50% of PAZy152 + C-term of sp|P22303|ACES_HUMAN	PAZy152	sp|P22303|ACES_HUMAN	438	131
+POS_chimera_A0A1W1ZJY9__sp|P00766|CTRA_BOVIN__f70	positive	N-term 70% of A0A1W1ZJY9 + C-term of sp|P00766|CTRA_BOVIN	A0A1W1ZJY9	sp|P00766|CTRA_BOVIN	379	305
+POS_chimera_PAZy388__sp|P00772|CELA1_PIG__f30	positive	N-term 30% of PAZy388 + C-term of sp|P00772|CELA1_PIG	PAZy388	sp|P00772|CELA1_PIG	266	79
+POS_chimera_PAZy312__sp|P22643|DHLA_XANAU__f50	positive	N-term 50% of PAZy312 + C-term of sp|P22643|DHLA_XANAU	PAZy312	sp|P22643|DHLA_XANAU	306	151
+POS_chimera_PAZy325__sp|P22303|ACES_HUMAN__f70	positive	N-term 70% of PAZy325 + C-term of sp|P22303|ACES_HUMAN	PAZy325	sp|P22303|ACES_HUMAN	420	235
+POS_chimera_A0A0L6CLF9__sp|P00766|CTRA_BOVIN__f30	positive	N-term 30% of A0A0L6CLF9 + C-term of sp|P00766|CTRA_BOVIN	A0A0L6CLF9	sp|P00766|CTRA_BOVIN	262	90
+POS_chimera_A0ABQ4E7M7__sp|P00772|CELA1_PIG__f50	positive	N-term 50% of A0ABQ4E7M7 + C-term of sp|P00772|CELA1_PIG	A0ABQ4E7M7	sp|P00772|CELA1_PIG	340	207
+POS_chimera_PAZy394__sp|P22643|DHLA_XANAU__f70	positive	N-term 70% of PAZy394 + C-term of sp|P22643|DHLA_XANAU	PAZy394	sp|P22643|DHLA_XANAU	293	200
+POS_chimera_PAZy261__sp|P22303|ACES_HUMAN__f30	positive	N-term 30% of PAZy261 + C-term of sp|P22303|ACES_HUMAN	PAZy261	sp|P22303|ACES_HUMAN	510	80
+POS_chimera_PAZy526__sp|P00766|CTRA_BOVIN__f50	positive	N-term 50% of PAZy526 + C-term of sp|P00766|CTRA_BOVIN	PAZy526	sp|P00766|CTRA_BOVIN	268	145
+POS_chimera_PAZy320__sp|P00772|CELA1_PIG__f70	positive	N-term 70% of PAZy320 + C-term of sp|P00772|CELA1_PIG	PAZy320	sp|P00772|CELA1_PIG	311	231
